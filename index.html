@@ -538,7 +538,7 @@
   <aside class="sidebar">
     <div class="brand-box">
       <h1>🍼 5월말~6월초 출산 올인원 가이드</h1>
-      <p>현재 14주 · 2027.06.01 예정 · 초여름 맞춤</p>
+      <p>현재 14주 1일 · 2027.06.01 예정 · 성북구 맞춤</p>
     </div>
 
     <div class="search-box">
@@ -755,9 +755,68 @@
     <!-- 3. Supplements -->
     <section class="sec-block" id="sec-supplements">
       <div class="sec-header">
-        <h2>💊 임산부 필수 영양제 6종 (인기템 &amp; 구매링크)</h2>
-        <span class="sec-sub">복용 시기 · 중단 시점 · 대안 비교</span>
+        <h2>💊 임산부 필수 영양제 · 의학적 근거 &amp; 현재 복용 현황</h2>
+        <span class="sec-sub">보건복지부·질병관리청 ‘한국인 영양소 섭취기준’ 기반</span>
       </div>
+
+      <div class="note-box" style="margin-top:0; margin-bottom:14px; background:#eff6ff; border-left-color:#2563eb; color:#1e3a8a;">
+        🩺 <strong>현재 14주 1일 복용 조합 진단 (엘레뉴 1 + 마미앤대디 비타민D 2000IU + 마미앤대디 오메가3 DHA 500mg):</strong><br>
+        • <strong>비타민 D 합산:</strong> 엘레뉴(600 IU) + 마미앤대디(2,000 IU) = <strong>총 2,600 IU/일</strong> → 상한선(4,000 IU) 이내로 결핍 방어에 아주 적정합니다.<br>
+        • <strong>오메가3:</strong> DHA 100% 500mg → 임상 권고량(300mg+)을 충분히 충족하며 어취/중금속 우려 없는 식물성입니다.<br>
+        • <strong>⚠️ 핵심 체크 (철분 전환):</strong> 현재 드시는 <strong>엘레뉴 1단계에는 철분이 0mg</strong>입니다(12주까지용). 남은 엘레뉴 1을 다 드신 뒤에는 <strong>철분 60mg이 포함된 ‘엘레뉴 2단계’로 교체</strong>하거나, <strong>16주부터 단독 철분제(보건소/단일제)를 반드시 추가</strong>하셔야 합니다!
+      </div>
+
+      <div class="table-wrap" style="margin-bottom:16px;">
+        <table>
+          <thead>
+            <tr>
+              <th>영양소</th>
+              <th>권장 / 충분섭취량</th>
+              <th>상한섭취량</th>
+              <th>복용 시기</th>
+              <th>의학적 선택 이유 (기전)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>엽산</strong></td>
+              <td><strong>620 µg DFE/일</strong></td>
+              <td>1,000 µg DFE/일</td>
+              <td>임신 전 ~ 12주<br>(중기엔 종비 포함)</td>
+              <td>수정 후 28일 내 닫히는 <strong>태아 뇌·척수 신경관 결손 예방</strong> 및 세포 분열·DNA 합성 필수.</td>
+            </tr>
+            <tr>
+              <td><strong>철분</strong></td>
+              <td><strong>21 mg/일</strong></td>
+              <td>45 mg/일<br>(빈혈 시 조절)</td>
+              <td><strong>16주 ~ 출산 후 2~3개월</strong></td>
+              <td>임신 중기 이후 <strong>모체 혈액량 약 45% 증가</strong> 대응, 태아 산소 공급 및 산모 빈혈·어지럼증 예방.</td>
+            </tr>
+            <tr>
+              <td><strong>비타민 D</strong></td>
+              <td><strong>400 IU (10 µg)/일</strong><br>(실제 1~2천 IU 보충)</td>
+              <td>4,000 IU/일</td>
+              <td><strong>전 기간 ~ 수유기</strong></td>
+              <td>장내 <strong>칼슘 흡수율 촉진</strong>, 태아 골격 형성 및 산모 면역·임신중독증·조산 위험 감소.</td>
+            </tr>
+            <tr>
+              <td><strong>오메가3 (DHA)</strong></td>
+              <td><strong>300 mg 이상/일</strong><br>(DHA+EPA 합)</td>
+              <td>3,000 mg 이하</td>
+              <td><strong>13~16주 ~ 34~36주</strong><br>(출산 전 중단 상의)</td>
+              <td>태아 <strong>대뇌 피질·망막(시각)</strong> 신경세포 구성 필수 지방산. 막달엔 지혈 이슈로 중단 여부 상의.</td>
+            </tr>
+            <tr>
+              <td><strong>칼슘</strong></td>
+              <td><strong>800 mg/일</strong></td>
+              <td>2,500 mg/일</td>
+              <td><strong>20주 ~ 수유기</strong><br>(철분과 2시간 분리)</td>
+              <td>태아 뼈·치아 급성장기 골격 형성 및 산모 골밀도 저하·종아리 경련(쥐) 예방.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
       <div class="items-list" id="list-supplements"></div>
     </section>
 
@@ -870,57 +929,57 @@
 const SUPPLEMENTS = [
   {
     id: "S-1", status: "owned",
-    name: "솔가 엽산 400 / 800",
-    price: "약 1~2만원대",
-    use: "임신 전 ~ 15주 (태아 신경관 결손 예방)",
-    reason: "14주 현재 마무리 단계. 알약이 매우 작아 입덧 시기에도 삼키기 편한 스테디셀러. 대안: 활성형 엽산(프리솔라·락티브·쁘띠앤) 또는 보건소 무료 엽산.",
-    img: "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0001/A00000001231916ko.jpg?l=ko&QT=85&SF=webp&sharpen=1x0.5",
-    naver: "솔가 엽산 400", coupang: "솔가 엽산 400"
+    name: "바이엘 엘레뉴 1 (17가지 비타민·미네랄 · 엽산 1,360µg)",
+    price: "약 4만원대 (1정당 343원)",
+    use: "현재 14주 1일 복용중 (원래 임신 준비~12주용 · 철분 0mg)",
+    reason: "의학적 이유: 초기 신경관 형성을 위한 고함량 엽산+비타민D(600IU)+17종 미량영양소 보충. ⚠️ 현재 14주 1일이므로 소진 후에는 철분 60mg이 포함된 '엘레뉴 2단계'로 넘어가세요.",
+    img: "https://www.elenew.co.kr/sites/g/files/vrxlpx49726/files/2026-02/Elenew%20I_Pack_C.png",
+    official: "https://www.elenew.co.kr/", naver: "바이엘 엘레뉴 1", coupang: "엘레뉴 1 임산부 비타민"
   },
   {
-    id: "S-2", status: "buy",
-    name: "차병원 닥터프로그램 마더스케어 (2단계 철분)",
-    price: "약 3~4만원대",
-    use: "16주 시작 ~ 출산 후 2~3개월 (모체 빈혈·태아 산소 공급)",
-    reason: "곧 16주 진입 시 필수 시작! 산부인과 의료진 설계로 선호도 최상위. 대안: 위장장애 시 인테로 헤마 부스터·액상 철분(볼그레), 보건소 무료 철분제.",
-    img: "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/63402c23-dccf-4bac-8eb2-cf3af3ad9a39.jpg",
-    naver: "차병원 닥터프로그램 마더스케어", coupang: "차병원 마더스케어"
+    id: "S-2", status: "owned",
+    name: "마미앤대디 비건 식물성 비타민D 2000IU 미니",
+    price: "17,970원 (60정)",
+    use: "현재 14주 1일 복용중 (전 기간 ~ 출산 후 수유기)",
+    reason: "의학적 이유: 한국인 여성 결핍률이 높아 충분섭취량(400IU) 이상 보충 권장. 엘레뉴(600IU)+2,000IU = 총 2,600IU/일로 상한(4,000IU) 이내 적정. 초소형 미니 캡슐이라 목넘김 편함.",
+    img: "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/296c4a19-a77f-43b0-84c8-fc408db402b6.jpg",
+    naver: "마미앤대디 비타민D 2000IU", coupang: "마미앤대디 비건 식물성 비타민D 2000IU"
   },
   {
-    id: "S-3", status: "buy",
-    name: "솔가 비타민 D3 (1000 / 2200 IU)",
-    price: "약 1~2만원대",
-    use: "임신 전 기간 ~ 출산 후 수유기 (칼슘 흡수·면역력)",
-    reason: "임산부 대부분 부족해 상시 섭취. 대안: 쏜리서치·나우푸드 또는 드롭형 비타민D.",
-    img: "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0010/A00000010441716ko.jpg?l=ko&QT=85&SF=webp&sharpen=1x0.5",
-    naver: "솔가 비타민 D3", coupang: "솔가 비타민 D3"
+    id: "S-3", status: "owned",
+    name: "마미앤대디 임산부 비건 식물성 알티지 오메가3 DHA 미니",
+    price: "26,990원 (60정)",
+    use: "현재 14주 1일 복용중 (DHA 100% 500mg · 34~36주 전 중단 상의)",
+    reason: "의학적 이유: 태아 뇌·망막 발달 권고량(300mg+) 충족. 미세조류 기반 비건 rTG라 중금속·어취 없고, DHA 100%라 EPA 지혈 이슈도 상대적으로 적음(단, 막달엔 주치의 상의).",
+    img: "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/1978e432-4ecc-4055-905c-bf55def1fcff.jpg",
+    naver: "마미앤대디 오메가3 DHA 미니", coupang: "마미앤대디 비건 식물성 알티지 오메가3 DHA 미니"
   },
   {
     id: "S-4", status: "buy",
-    name: "쁘띠앤 식물성 rTG 국민 오메가3",
-    price: "약 3만원대",
-    use: "13~16주 시작 ~ 34주 일시 중단 (두뇌·망막 발달)",
-    reason: "미세조류 유래 식물성이라 중금속·어취 걱정 적음. 출산 2~3주 전(34~36주)엔 지혈 방해 우려로 중단 필수. 대안: 종근당 아이오메가·레이델.",
-    img: "https://m.apharmhealth.co.kr/web/product/big/202603/9c88a293d6cbc1557da06812b1f7f4bf.png",
-    naver: "쁘띠앤 국민 오메가3", coupang: "쁘띠앤 오메가3"
+    name: "바이엘 엘레뉴 2단계 (또는 16주 단독 철분제 추가)",
+    price: "약 4~5만원대",
+    use: "엘레뉴 1 소진 직후 ~ 출산 후 수유기 (엽산 800µg + 철분 60mg)",
+    reason: "의학적 이유: 16주 이후 혈액량 45% 증가로 철분 필수(권장 21mg, 상한 45mg이나 임신성 빈혈 예방 위해 2단계에 60mg 배합). 위장장애 심하면 닥터프로그램·볼그레 액상·보건소 철분제로 대안.",
+    img: "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/63402c23-dccf-4bac-8eb2-cf3af3ad9a39.jpg",
+    official: "https://www.elenew.co.kr/", naver: "바이엘 엘레뉴 2단계", coupang: "엘레뉴 2단계"
   },
   {
     id: "S-5", status: "buy",
     name: "쁘띠앤 리포좀 칼마디 (칼슘·마그네슘·비타민D)",
     price: "약 3만원대",
     use: "20주 시작 ~ 수유기 (태아 골격·산모 다리 쥐 예방)",
-    reason: "흡수율 높인 리포좀 제형. 철분과 흡수를 방해하므로 최소 2시간 간격 분리 복용! 대안: 닥터에디션·뉴트원 칼마디.",
+    reason: "의학적 이유: 20주 이후 태아 골격 급성장기 대응(권장 800mg/일). 철분과 흡수를 서로 방해하므로 엘레뉴 2단계(철분)와는 최소 2시간 이상 시간 간격을 두고 복용하세요.",
     img: "https://m.apharmhealth.co.kr/web/product/big/202603/f0ccb1bc453bc3f0b213188c5c291692.png",
     naver: "쁘띠앤 칼마디", coupang: "쁘띠앤 칼마디"
   },
   {
     id: "S-6", status: "buy",
-    name: "쎌바이오텍 듀오락 유산균 (또는 엘레뉴 2단계 올인원)",
-    price: "약 3~5만원대",
-    use: "전 기간 ~ 출산 후 (철분제 변비 완화·장건강)",
-    reason: "16주 철분제 시작 시 변비 예방에 필수. 여러 알 챙기기 번거로우면 바이엘 엘레뉴 2단계 올인원으로 통합 가능.",
+    name: "쎌바이오텍 듀오락 유산균 (임산부 변비 방어)",
+    price: "약 3만원대",
+    use: "16주 철분 시작 전후 ~ 출산 후",
+    reason: "의학적 이유: 16주 철분제(60mg) 복용을 시작하면 장운동 저하+철분 부작용으로 임산부 변비가 심해지기 쉬워 장내 유익균 보충이 실전적으로 큰 도움이 됩니다.",
     img: "https://www.duolac.co.kr/shopimages/cbtis/0060010000422.jpg",
-    naver: "듀오락 유산균", coupang: "바이엘 엘레뉴 2단계"
+    naver: "듀오락 유산균", coupang: "듀오락 유산균"
   }
 ];
 
