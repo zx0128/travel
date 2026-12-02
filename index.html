@@ -4,29 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>🇵🇹 🇪🇸 2026 포르투갈 & 스페인 완벽 여행 가이드</title>
+  <title>🍼 2027 5월말~6월초 출산 · 임신·육아 올인원 가이드</title>
   <style>
     :root {
-      --primary: #1e3a8a;
-      --primary-dark: #172554;
-      --accent: #d97706;
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --text: #1e293b;
+      --primary: #be185d;
+      --primary-light: #fdf2f8;
+      --accent: #0369a1;
+      --teal: #0f766e;
+      --amber: #b45309;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --text: #0f172a;
       --text-muted: #64748b;
       --border: #e2e8f0;
-
-      --pt-color: #0f4c81;
-      --pt-light: #eff6ff;
-      --pt-border: #bfdbfe;
-
-      --sev-color: #991b1b;
-      --sev-light: #fef2f2;
-      --sev-border: #fecaca;
-
-      --bcn-color: #a81d24;
-      --bcn-light: #fff1f2;
-      --bcn-border: #fecdd3;
+      --sidebar-w: 276px;
     }
 
     * {
@@ -36,738 +27,999 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      background-color: var(--bg);
+      background: var(--bg);
       color: var(--text);
-      display: flex;
-      justify-content: center;
-      padding: 16px;
-      min-height: 100vh;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 840px;
-      background: var(--card-bg);
-      border-radius: 16px;
-      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    header {
-      background: linear-gradient(135deg, #0f4c81 0%, #1e3a8a 45%, #991b1b 100%);
-      color: white;
-      padding: 30px 20px;
-      text-align: center;
-    }
-
-    .flag-group {
-      font-size: 1.8rem;
-      margin-bottom: 8px;
-    }
-
-    header h1 {
-      font-size: 1.45rem;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      line-height: 1.35;
-    }
-
-    header p {
-      font-size: 0.9rem;
-      color: #e2e8f0;
-      margin-top: 6px;
-    }
-
-    .overview-bar {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      background: #f1f5f9;
-      border-bottom: 1px solid var(--border);
-      padding: 14px 16px;
-      gap: 8px;
-    }
-
-    .overview-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-    }
-
-    .overview-item .label {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      font-weight: 600;
-      margin-bottom: 2px;
-    }
-
-    .overview-item .value {
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .content-section {
-      padding: 24px 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .section-desc {
-      font-size: 0.88rem;
-      color: var(--text-muted);
       line-height: 1.5;
     }
 
-    .guide-card {
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      transition: transform 0.2s, box-shadow 0.2s;
-      background: #ffffff;
+    .app-layout {
+      display: flex;
+      min-height: 100vh;
+      max-width: 1360px;
+      margin: 0 auto;
+    }
+
+    /* Left Fixed/Sticky Sidebar */
+    .sidebar {
+      width: var(--sidebar-w);
+      flex-shrink: 0;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
       display: flex;
       flex-direction: column;
-      text-decoration: none;
-      color: inherit;
+      padding: 16px 14px;
+      gap: 12px;
+      z-index: 20;
     }
 
-    .guide-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.12);
+    .brand-box {
+      background: linear-gradient(135deg, #be185d 0%, #0369a1 65%, #0f766e 100%);
+      color: #fff;
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .brand-box h1 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+    .brand-box p {
+      font-size: 0.76rem;
+      color: #f1f5f9;
+      margin-top: 4px;
     }
 
-    .card-top {
-      padding: 16px 20px;
+    .search-box input {
+      width: 100%;
+      padding: 8px 11px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.83rem;
+      outline: none;
+      background: #f8fafc;
+    }
+    .search-box input:focus {
+      border-color: var(--accent);
+      background: #fff;
+    }
+
+    .filter-pills {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+    }
+    .filter-pill {
+      padding: 6px 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: #f8fafc;
+      color: var(--text-muted);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s;
+    }
+    .filter-pill.active {
+      background: var(--text);
+      color: #fff;
+      border-color: var(--text);
+    }
+
+    .toc {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .toc-group-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      padding: 8px 8px 3px;
+      letter-spacing: 0.3px;
+    }
+    .toc-link {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .card-pt .card-top { background: var(--pt-light); border-bottom-color: var(--pt-border); }
-    .card-sev .card-top { background: var(--sev-light); border-bottom-color: var(--sev-border); }
-    .card-bcn .card-top { background: var(--bcn-light); border-bottom-color: var(--bcn-border); }
-
-    .card-title-group {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .card-flag {
-      font-size: 1.6rem;
-    }
-
-    .card-title-main {
-      font-size: 1.15rem;
-      font-weight: 800;
-    }
-
-    .card-pt .card-title-main { color: var(--pt-color); }
-    .card-sev .card-title-main { color: var(--sev-color); }
-    .card-bcn .card-title-main { color: var(--bcn-color); }
-
-    .card-days-badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 12px;
-      color: white;
-    }
-
-    .card-pt .card-days-badge { background: var(--pt-color); }
-    .card-sev .card-days-badge { background: var(--sev-color); }
-    .card-bcn .card-days-badge { background: var(--bcn-color); }
-
-    .card-body {
-      padding: 16px 20px;
-      flex: 1;
-    }
-
-    .card-dates {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      font-weight: 600;
-      margin-bottom: 10px;
-    }
-
-    .card-highlights {
-      list-style: none;
-      font-size: 0.86rem;
-      line-height: 1.65;
+      padding: 7px 10px;
+      border-radius: 8px;
+      text-decoration: none;
       color: #334155;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: background 0.15s, color 0.15s;
+    }
+    .toc-link:hover {
+      background: #f1f5f9;
+    }
+    .toc-link.active {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .toc-count {
+      font-size: 0.72rem;
+      background: #e2e8f0;
+      color: #475569;
+      padding: 1px 6px;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+    .toc-link.active .toc-count {
+      background: #fbcfe8;
+      color: #9d174d;
     }
 
-    .card-highlights li {
-      position: relative;
-      padding-left: 16px;
-      margin-bottom: 4px;
+    /* Main Content */
+    .main-content {
+      flex: 1;
+      min-width: 0;
+      padding: 24px 28px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
     }
 
-    .card-highlights li::before {
-      content: "•";
-      font-weight: bold;
-      position: absolute;
-      left: 2px;
+    .sec-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      scroll-margin-top: 16px;
+    }
+
+    .sec-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 2px solid var(--border);
+    }
+    .sec-header h2 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .sec-sub {
+      font-size: 0.82rem;
+      font-weight: 600;
       color: var(--accent);
     }
 
-    .card-footer {
-      padding: 14px 20px;
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .summary-card {
       background: #f8fafc;
-      border-top: 1px solid var(--border);
-    }
-
-    .action-btn {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 6px;
-      width: 100%;
-      text-align: center;
-      padding: 12px;
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: white;
-      border-radius: 8px;
-      transition: opacity 0.2s;
-    }
-
-    .card-pt .action-btn { background: var(--pt-color); }
-    .card-sev .action-btn { background: var(--sev-color); }
-    .card-bcn .action-btn { background: var(--bcn-color); }
-
-    .guide-card:hover .action-btn {
-      opacity: 0.92;
-    }
-
-    .info-box {
-      background: #f8fafc;
-      border: 1px dashed var(--border);
-      border-radius: 12px;
-      padding: 16px 18px;
-      font-size: 0.84rem;
-      line-height: 1.6;
-      color: var(--text-muted);
-    }
-
-    .info-box strong {
-      color: var(--text);
-    }
-
-    footer {
-      padding: 18px;
-      text-align: center;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      border-top: 1px solid var(--border);
-      background: #f8fafc;
-    }
-
-    @media (max-width: 600px) {
-      .overview-bar {
-        grid-template-columns: 1fr;
-        gap: 12px;
-      }
-      header h1 {
-        font-size: 1.28rem;
-      }
-    }
-
-    .info-card {
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      background: #ffffff;
-      padding: 20px;
-      margin-top: 10px;
-    }
-    .info-card-header {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--text);
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .table-responsive {
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      margin-top: 10px;
       border: 1px solid var(--border);
       border-radius: 10px;
+      padding: 12px 14px;
     }
-    .custom-table {
+    .summary-card .lbl {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .summary-card .val {
+      font-size: 0.95rem;
+      font-weight: 800;
+      margin-top: 2px;
+      color: var(--text);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+    table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.84rem;
-      min-width: 680px;
+      font-size: 0.83rem;
+      min-width: 580px;
     }
-    .custom-table th, .custom-table td {
-      padding: 11px 13px;
+    th, td {
+      padding: 10px 12px;
       border-bottom: 1px solid var(--border);
       text-align: left;
-      line-height: 1.5;
+      vertical-align: top;
     }
-    .custom-table th {
-      background: #f1f5f9;
+    th {
+      background: #f8fafc;
       font-weight: 700;
       color: var(--text);
       white-space: nowrap;
     }
-    .custom-table tr:last-child td {
-      border-bottom: none;
-    }
-    .custom-table tr:hover {
-      background: #f8fafc;
-    }
-    .strategy-grid {
+    tr:last-child td { border-bottom: none; }
+
+    /* Timeline (Pregnancy Weeks) */
+    .week-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 12px;
-      margin-top: 10px;
     }
-    .strategy-item {
-      background: #f8fafc;
+    .week-card {
       border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
       border-radius: 10px;
-      padding: 14px;
+      padding: 13px 15px;
+      background: #fff;
     }
-    .strategy-city {
-      font-weight: 700;
-      font-size: 0.95rem;
+    .week-card.current {
+      background: #fdf2f8;
+      border-color: #fbcfe8;
+      border-left-color: var(--primary);
+    }
+    .week-title {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--primary);
       margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
     }
-    .strategy-desc {
-      font-size: 0.84rem;
+    .week-list {
+      list-style: none;
+      font-size: 0.82rem;
       color: #334155;
       line-height: 1.55;
     }
-    .tag-badge {
-      display: inline-block;
-      padding: 2px 7px;
-      border-radius: 4px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      margin-right: 4px;
+    .week-list li {
+      padding-left: 12px;
+      position: relative;
+      margin-bottom: 4px;
     }
-    .tag-blue { background: #dbeafe; color: #1e40af; }
-    .tag-red { background: #fee2e2; color: #991b1b; }
-    .tag-green { background: #dcfce7; color: #166534; }
-    .tag-amber { background: #fef3c7; color: #92400e; }
+    .week-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
 
+    /* Item Cards */
+    .items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .item-row {
+      display: flex;
+      gap: 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      background: #fff;
+      transition: box-shadow 0.15s;
+    }
+    .item-row:hover {
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    }
+    .item-row.status-owned {
+      background: #f0fdf4;
+      border-color: #bbf7d0;
+    }
+    .item-row.status-pending {
+      background: #fffbeb;
+      border-color: #fde68a;
+    }
+
+    .item-thumb {
+      width: 84px;
+      height: 84px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      color: var(--text-muted);
+    }
+    .item-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .item-body {
+      flex: 1;
+      min-width: 0;
+    }
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .item-title-wrap {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .item-code {
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: #e2e8f0;
+      color: #334155;
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+    .item-name {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .item-price {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: #e0f2fe;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .status-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .st-owned { background: #dcfce7; color: #166534; }
+    .st-pending { background: #fef3c7; color: #92400e; }
+    .st-buy { background: #fee2e2; color: #991b1b; }
+
+    .item-meta {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 8px;
+      margin-top: 6px;
+      font-size: 0.82rem;
+      line-height: 1.5;
+    }
+    .meta-box {
+      background: rgba(248, 250, 252, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      color: #334155;
+    }
+    .meta-box strong {
+      color: var(--text);
+      font-size: 0.76rem;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .item-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 9px;
+    }
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .btn-link:hover { opacity: 0.85; }
+    .btn-official { background: #0f172a; color: #fff; }
+    .btn-naver { background: #03c75a; color: #fff; }
+    .btn-coupang { background: #e11d48; color: #fff; }
+    .btn-pharmacy { background: #e2e8f0; color: #475569; cursor: default; }
+
+    .note-box {
+      margin-top: 12px;
+      padding: 11px 14px;
+      background: #fffbeb;
+      border-left: 4px solid #d97706;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.82rem;
+      color: #92400e;
+    }
+
+    .priority-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .priority-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      background: #f8fafc;
+    }
+    .priority-card h3 {
+      font-size: 0.92rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .empty-msg {
+      padding: 18px;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      background: #f8fafc;
+      border-radius: 10px;
+      border: 1px dashed var(--border);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 900px) {
+      .app-layout {
+        flex-direction: column;
+      }
+      .sidebar {
+        width: 100%;
+        height: auto;
+        position: sticky;
+        top: 0;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 12px;
+        gap: 8px;
+      }
+      .toc {
+        flex-direction: row;
+        overflow-x: auto;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      .toc::-webkit-scrollbar { display: none; }
+      .toc-group-label { display: none; }
+      .toc-link {
+        white-space: nowrap;
+        flex-shrink: 0;
+        background: #f8fafc;
+        border: 1px solid var(--border);
+      }
+      .filter-pills {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .main-content {
+        padding: 14px 12px 48px;
+        gap: 18px;
+      }
+      .sec-block {
+        padding: 16px 14px;
+        scroll-margin-top: 175px;
+      }
+      .summary-grid, .item-meta {
+        grid-template-columns: 1fr;
+      }
+      .item-row {
+        flex-direction: column;
+      }
+      .item-thumb {
+        width: 72px;
+        height: 72px;
+      }
+    }
   </style>
 </head>
 <body>
 
-<div class="container">
-  <header>
-    <div class="flag-group">🇵🇹 🇪🇸</div>
-    <h1>2026 포르투갈 & 스페인 완벽 여행 가이드</h1>
-    <p>15박 16일 전 일정 미식 & 정밀 지도 통합 포털</p>
-  </header>
-
-  <!-- Trip Overview Summary -->
-  <div class="overview-bar">
-    <div class="overview-item">
-      <span class="label">📅 여행 기간</span>
-      <span class="value">9/11(금) ~ 9/26(토) (15박 16일)</span>
-    </div>
-    <div class="overview-item">
-      <span class="label">📍 여행 도시</span>
-      <span class="value">리스본 ➔ 포르투 ➔ 세비야 ➔ 그라나다 ➔ 바르셀로나</span>
-    </div>
-    <div class="overview-item">
-      <span class="label">🗺️ 정밀 지도</span>
-      <span class="value">전 일정 100% 구글맵 단독 핀 연동</span>
-    </div>
-  </div>
-
-  <div class="content-section">
-    <p class="section-desc">원하시는 권역의 카드를 터치하면 해당 일정의 상세 시간표, 동선 거리, 미식 메뉴 및 구글 지도 핀이 탑재된 가이드로 바로 이동합니다.</p>
-
-    <!-- Card 1: Portugal (Lisbon & Porto) -->
-    <a class="guide-card card-pt" href="리스본포르투_완성본.html">
-      <div class="card-top">
-        <div class="card-title-group">
-          <span class="card-flag">🇵🇹</span>
-          <span class="card-title-main">포르투갈 (리스본 & 포르투)</span>
-        </div>
-        <span class="card-days-badge">Day 1 ~ Day 7</span>
-      </div>
-      <div class="card-body">
-        <div class="card-dates">🗓️ 9/11(금) ~ 9/17(목) · 6박 7일</div>
-        <ul class="card-highlights">
-          <li><strong>리스본:</strong> 벨렝탑, 제로니무스 수도원, 코메르시우 광장, 신트라·카스카이스 근교</li>
-          <li><strong>포르투:</strong> CP 기차 이동, 상벤투역 아줄레주, 동 루이스 1세 다리, 와이너리 투어</li>
-          <li><strong>미식:</strong> 파스텔 드 나타, 비파냐, 프란세지냐, 마토지뉴시 해변 해산물, 바스쿠다가마 푸드코트</li>
-          <li><strong>부록:</strong> 리스본 & 포르투 비상 백업 맛집 리스트 탑재</li>
-        </ul>
-      </div>
-      <div class="card-footer">
-        <div class="action-btn">포르투갈 일정 보러 가기 ▶</div>
-      </div>
-    </a>
-
-    <!-- Card 2: Spain - Andalucia (Sevilla & Granada) -->
-    <a class="guide-card card-sev" href="세비야그라나다_완성본.html">
-      <div class="card-top">
-        <div class="card-title-group">
-          <span class="card-flag">🇪🇸</span>
-          <span class="card-title-main">스페인 안달루시아 (세비야 & 그라나다)</span>
-        </div>
-        <span class="card-days-badge">Day 8 ~ Day 11</span>
-      </div>
-      <div class="card-body">
-        <div class="card-dates">🗓️ 9/18(금) ~ 9/21(월) · 3박 4일</div>
-        <ul class="card-highlights">
-          <li><strong>세비야:</strong> 야간버스 새벽 도착 연계, 스페인 광장, 세비야 대성당 & 히랄다탑, 알카사르</li>
-          <li><strong>그라나다:</strong> 렌페 이동, 알함브라 궁전 전일 투어, 산 니콜라스 전망대 황금빛 야경</li>
-          <li><strong>미식:</strong> 츄러스 오픈런, 이베리코 볼살스튜, 플라멩코 타파스, 누에바 광장 보데가, 후안 라나스 석양 디너</li>
-          <li><strong>부록:</strong> 안달루시아 웨이팅/휴무 대비 비상 대안 맛집 테이블 탑재</li>
-        </ul>
-      </div>
-      <div class="card-footer">
-        <div class="action-btn">세비야 & 그라나다 일정 보러 가기 ▶</div>
-      </div>
-    </a>
-
-    <!-- Card 3: Spain - Catalunya (Barcelona) -->
-    <a class="guide-card card-bcn" href="바르셀로나_완성본.html">
-      <div class="card-top">
-        <div class="card-title-group">
-          <span class="card-flag">🇪🇸</span>
-          <span class="card-title-main">스페인 카탈루냐 (바르셀로나 & 귀국)</span>
-        </div>
-        <span class="card-days-badge">Day 12 ~ Day 16</span>
-      </div>
-      <div class="card-body">
-        <div class="card-dates">🗓️ 9/22(화) ~ 9/26(토) · 4박 5일</div>
-        <ul class="card-highlights">
-          <li><strong>바르셀로나:</strong> 부엘링 항공 이동, 고딕·보른 지구 산책, 가우디 버스투어, 몬주익 분수쇼</li>
-          <li><strong>해변 & 쇼핑:</strong> 람블라스 거리, 보케리아 시장, 바르셀로네타 해변 자전거 라이딩, 그라시아 쇼핑</li>
-          <li><strong>미식:</strong> 비니투스 꿀대구, 바르셀로네타 빠에야, 라 푸비야 점심, 존 케이크 본점, 부보 초콜릿</li>
-          <li><strong>귀국:</strong> 카탈루냐 미술관 전망대, 공항버스 A1, 엘프라트 공항 출국 동선</li>
-        </ul>
-      </div>
-      <div class="card-footer">
-        <div class="action-btn">바르셀로나 일정 보러 가기 ▶</div>
-      </div>
-    </a>
-
-
-    <!-- 1. 도시별 대중교통 카드 및 결제 전략 요약 -->
-    <div class="info-card">
-      <div class="info-card-header">💳 도시별 대중교통 카드 및 결제 전략 요약</div>
-      <div class="strategy-grid">
-        <div class="strategy-item">
-          <div class="strategy-city">🇵🇹 리스본 (Lisbon)</div>
-          <div class="strategy-desc">
-            <span class="tag-badge tag-blue">비바 비아젱 Zapping</span>
-            역 자동발권기에서 비바 비아젱(Viva Viagem) 카드 발급 후 금액을 충전하는 <strong>Zapping 방식</strong> 선택 (메트로·트램 15E·버스 모두 €1.61 할인가 적용, 트램 내 현금 승차 €3.10 대비 50% 절약).
-          </div>
-        </div>
-        <div class="strategy-item">
-          <div class="strategy-city">🇵🇹 포르투 (Porto)</div>
-          <div class="strategy-desc">
-            <span class="tag-badge tag-blue">안단테 카드 / CP 무료 환승</span>
-            발권기에서 안단테(Andante) 카드 구매 후 Zone 2 충전 사용. 리스본발 CP 고속열차 승차권 소지 시 <strong>캄파냥역 ➔ 상벤투역 로컬 열차 무료 환승</strong> 가능.
-          </div>
-        </div>
-        <div class="strategy-item">
-          <div class="strategy-city">🇪🇸 세비야 (Seville)</div>
-          <div class="strategy-desc">
-            <span class="tag-badge tag-red">컨택리스 카드 직접 태그</span>
-            교통카드 별도 발급 없이 시내버스 탑승 시 <strong>해외 컨택리스 신용카드(또는 애플페이)</strong>를 요금 단말기에 직접 태그 (1회 약 €1.40). 택시도 신용카드 결제 완비.
-          </div>
-        </div>
-        <div class="strategy-item">
-          <div class="strategy-city">🇪🇸 그라나다 (Granada)</div>
-          <div class="strategy-desc">
-            <span class="tag-badge tag-amber">알함브라 미니버스 소액 현금</span>
-            알함브라 급경사를 오르는 빨간색 미니버스(C30, C32)는 거스름돈이 빠르게 나오는 <strong>소액 현금(€1.40 기준, €5/€10권 또는 동전)</strong> 지불이 가장 빠르고 편리.
-          </div>
-        </div>
-        <div class="strategy-item" style="grid-column: 1 / -1;">
-          <div class="strategy-city">🇪🇸 바르셀로나 (Barcelona)</div>
-          <div class="strategy-desc">
-            <span class="tag-badge tag-red">T-Casual (1존 10회권)</span>
-            메트로역 발권기에서 10회권 교통카드인 <strong>T-Casual (1존, 약 €12.15)</strong> 구매. 시내버스·메트로 75분 내 환승 커버 가능.<br>
-            ⚠️ <strong>주의:</strong> 다인승 불가(1인 1매 사용 필수). 공항버스(Aerobús A1)는 T-Casual 적용 제외이므로 전용 티켓(편도 €7.25, 왕복 €12.50) 별도 결제.
-          </div>
-        </div>
-      </div>
+<div class="app-layout">
+  <!-- Left Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="brand-box">
+      <h1>🍼 5월말~6월초 출산 올인원 가이드</h1>
+      <p>현재 14주 · 2027.06.01 예정 · 초여름 맞춤</p>
     </div>
 
-    <!-- 2. 1.5km 이상 주요 이동 구간 & 교통편 안내 -->
-    <div class="info-card">
-      <div class="info-card-header">🚌 1.5km 이상 주요 이동 구간 & 권장 교통편 총정리</div>
-      <p style="font-size:0.83rem; color:var(--text-muted); margin-bottom:6px;">체력 소모를 방지하고 캐리어 이동을 최적화하기 위해 대중교통/차량 이용이 권장되는 핵심 구간입니다.</p>
-      <div class="table-responsive">
-        <table class="custom-table">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="🔍 품목명 · 브랜드 · 용도 검색...">
+    </div>
+
+    <div class="filter-pills">
+      <button class="filter-pill active" data-filter="all">전체</button>
+      <button class="filter-pill" data-filter="buy">🛒 살 것</button>
+      <button class="filter-pill" data-filter="pending">🟡 고민</button>
+      <button class="filter-pill" data-filter="owned">✅ 보유</button>
+    </div>
+
+    <nav class="toc" id="tocNav">
+      <div class="toc-group-label">임신 · 개요</div>
+      <a class="toc-link active" href="#sec-overview">📌 보유 현황 &amp; 요약</a>
+      <a class="toc-link" href="#sec-pregnancy">🤰 주차별 검사 · 주의</a>
+      <a class="toc-link" href="#sec-supplements">💊 임산부 영양제 <span class="toc-count" id="cnt-supplements">6</span></a>
+
+      <div class="toc-group-label">출산 준비물 카테고리</div>
+      <a class="toc-link" href="#sec-A">🍼 A. 수유 · 이유 준비 <span class="toc-count" id="cnt-A">10</span></a>
+      <a class="toc-link" href="#sec-B">🧷 B. 기저귀 · 위생 <span class="toc-count" id="cnt-B">11</span></a>
+      <a class="toc-link" href="#sec-C">🛁 C. 목욕 · 스킨케어 <span class="toc-count" id="cnt-C">9</span></a>
+      <a class="toc-link" href="#sec-D">🛏️ D. 수면 · 침구 · 가구 <span class="toc-count" id="cnt-D">8</span></a>
+      <a class="toc-link" href="#sec-E">👕 E. 의류 · 패브릭 <span class="toc-count" id="cnt-E">6</span></a>
+      <a class="toc-link" href="#sec-F">🚗 F. 외출 · 이동 <span class="toc-count" id="cnt-F">6</span></a>
+      <a class="toc-link" href="#sec-G">🧺 G. 세탁 · 살균 · 환경 <span class="toc-count" id="cnt-G">5</span></a>
+
+      <div class="toc-group-label">실전 체크</div>
+      <a class="toc-link" href="#sec-summer">☀️ 초여름 체크 &amp; 우선순위</a>
+    </nav>
+  </aside>
+
+  <!-- Main Single-Page Scroll Content -->
+  <main class="main-content">
+
+    <!-- 1. Overview & Owned -->
+    <section class="sec-block" id="sec-overview">
+      <div class="sec-header">
+        <h2>📌 출산 준비 요약 &amp; 이미 보유·확정 목록</h2>
+        <span class="sec-sub">중복 구매 방지 · 2026.12.02 기준</span>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <div class="lbl">📅 현재 &amp; 출산 예정</div>
+          <div class="val">14주 ➔ 2027.06.01 (초여름)</div>
+        </div>
+        <div class="summary-card">
+          <div class="lbl">☀️ 계절 핵심 기준</div>
+          <div class="val">얇은 면/거즈 · 0.2 TOG · 태열 방어</div>
+        </div>
+        <div class="summary-card">
+          <div class="lbl">📱 참고 출처</div>
+          <div class="val">인스타 릴스 3종 + 산부인과·질병청</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
           <thead>
-            <tr>
-              <th>도시 / 일자</th>
-              <th>이동 구간</th>
-              <th>거리 / 소요시간</th>
-              <th>추천 교통수단</th>
-              <th>교통비 지불 방법 & 팁</th>
-            </tr>
+            <tr><th>상태</th><th>보유 / 확정 아이템</th><th>판단 &amp; 추가 구매 여부</th></tr>
           </thead>
           <tbody>
-            <tr>
-              <td><strong>리스본 (Day 1)</strong></td>
-              <td>리스본 공항(LIS) ➔ 시내 숙소</td>
-              <td>약 7.5~8.5km / 25분</td>
-              <td><span class="tag-badge tag-blue">우버/볼트</span> (또는 메트로)</td>
-              <td>앱 자동 결제 (볼트가 우버보다 저렴하며 심야 캐리어 이동 시 최고).</td>
-            </tr>
-            <tr>
-              <td><strong>리스본 (Day 2)</strong></td>
-              <td>시내 중심 ➔ 벨렝 지구 (수도원)</td>
-              <td>약 6.3~6.5km / 25분</td>
-              <td><span class="tag-badge tag-blue">트램 15E</span> / 728번 버스</td>
-              <td>비바 비아젱(Viva Viagem) Zapping 충전 태그 (€1.61).</td>
-            </tr>
-            <tr>
-              <td><strong>리스본 (Day 2)</strong></td>
-              <td>벨렝 탑 ➔ 아센소르 다 비카 (시내)</td>
-              <td>약 6.3km / 25분</td>
-              <td><span class="tag-badge tag-blue">트램 15E</span> / 볼트</td>
-              <td>피게이라/소드레행 트램 탑승 (Zapping) 또는 다리 피로 시 볼트(약 €6~€8).</td>
-            </tr>
-            <tr>
-              <td><strong>리스본 (Day 3)</strong></td>
-              <td>리스본 ➔ 신트라 페나성 / 근교</td>
-              <td>약 30km / 45분</td>
-              <td>투어 전용 버스 (또는 CP기차+434)</td>
-              <td>투어 차량 탑승. (자유 이동 시 Rossio역 CP기차 Zapping + 434버스 컨택리스).</td>
-            </tr>
-            <tr>
-              <td><strong>리스본 ➔ 포르투 (Day 4)</strong></td>
-              <td>오리엔트역 ➔ 캄파냐(Campanhã)역</td>
-              <td>약 310km / 2시간 39분</td>
-              <td><span class="tag-badge tag-blue">CP 고속열차 (AP/IC)</span></td>
-              <td>사전 예매 모바일 티켓 QR코드 검표. 오리엔트역 에스컬레이터 완비.</td>
-            </tr>
-            <tr>
-              <td><strong>포르투 (Day 4)</strong></td>
-              <td>캄파냐역 ➔ 상벤투역 / 숙소</td>
-              <td>약 1.7~2.5km / 5~10분</td>
-              <td><span class="tag-badge tag-blue">CP 로컬 열차</span> / 택시</td>
-              <td>상벤투행 로컬 열차 무료 환승(고속열차 티켓 소지자) 또는 택시/볼트(약 €4~€6).</td>
-            </tr>
-            <tr>
-              <td><strong>포르투 (Day 6)</strong></td>
-              <td>플로레스 거리 ➔ OMA Restaurante</td>
-              <td>약 1.7km / 20분</td>
-              <td>도보 산책 / 버스 200번 / 볼트</td>
-              <td>여유 산책 또는 Cordoaria 승강장에서 버스/볼트(약 €3.50, 6분) 탑승.</td>
-            </tr>
-            <tr>
-              <td><strong>포르투 (Day 6)</strong></td>
-              <td>OMA Restaurante ➔ 동 루이스 다리</td>
-              <td>약 2.2km / 25분</td>
-              <td>내리막 도보 / 볼트</td>
-              <td>디너 후 도보 야경 산책 또는 볼트/우버(약 €4~€5, 7분)로 다리 입구 이동.</td>
-            </tr>
-            <tr>
-              <td><strong>포르투 ➔ 세비야 (Day 7)</strong></td>
-              <td>포르투 ➔ 리스본 ➔ 세비야</td>
-              <td>약 310km + 460km</td>
-              <td>CP 열차 + FLIXBUS 야간버스</td>
-              <td>사전 예매 모바일 티켓 QR 탑승 (오리엔트역 푸드코트 저녁 식사 후 연계).</td>
-            </tr>
-            <tr>
-              <td><strong>세비야 (Day 8)</strong></td>
-              <td>아르마스 터미널 ➔ 숙소(도냐 리나)</td>
-              <td>약 2.2km / 12분</td>
-              <td><span class="tag-badge tag-red">택시 승강장 택시</span> / 21번 버스</td>
-              <td>터미널 앞 승강장 택시(약 €7~€10, 카드 가능) 또는 시내버스 컨택리스 태그.</td>
-            </tr>
-            <tr>
-              <td><strong>세비야 (Day 9)</strong></td>
-              <td>트리아나 ➔ 메트로폴 파라솔</td>
-              <td>약 2.1km / 25분</td>
-              <td>도보 산책 / 40번 버스 / 택시</td>
-              <td>이사벨 2세 다리 건너 도보 산책 또는 버스(40번)/택시(약 €5~€7, 8분).</td>
-            </tr>
-            <tr>
-              <td><strong>세비야 ➔ 그라나다 (Day 10)</strong></td>
-              <td>세비야 ➔ 론다·네르하 ➔ 그라나다</td>
-              <td>약 213km / 종일</td>
-              <td>일일 샌딩 투어 버스 (또는 렌페)</td>
-              <td>투어 차량으로 그라나다 호텔 앞 직결 하차. (렌페 이동 시 2시간 30분 QR 스캔).</td>
-            </tr>
-            <tr>
-              <td><strong>그라나다 (Day 10)</strong></td>
-              <td>그라나다 역 ➔ 숙소(잉글라테라)</td>
-              <td>약 1.8km / 15분</td>
-              <td><span class="tag-badge tag-amber">택시</span> / 33번 버스</td>
-              <td>렌페 이용 시 역 앞 택시 승강장 이용 권장 (약 €6~€8, 카드 가능).</td>
-            </tr>
-            <tr>
-              <td><strong>그라나다 (Day 11)</strong></td>
-              <td>누에바 광장 ➔ 알함브라 매표소</td>
-              <td>약 1.6km (급경사) / 10분</td>
-              <td><span class="tag-badge tag-amber">빨간 미니버스 C30/C32</span></td>
-              <td>도보 시 심한 오르막! 미니버스 탑승 필수, 1인 €1.40 소액 현금 기사 지불.</td>
-            </tr>
-            <tr>
-              <td><strong>그라나다 (Day 12)</strong></td>
-              <td>숙소 ➔ 그라나다 공항(GRX)</td>
-              <td>약 16km / 20~25분</td>
-              <td><span class="tag-badge tag-amber">택시 (추천)</span></td>
-              <td>숙소 프런트 콜 또는 큰길 탑승 (약 €25~€30, 카드 가능).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 12)</strong></td>
-              <td>공항(BCN T1) ➔ 카탈루냐 광장</td>
-              <td>약 13km / 35분</td>
-              <td><span class="tag-badge tag-red">공항버스 Aerobús A1</span></td>
-              <td>터미널 지하 승강장 키오스크 또는 기사에게 컨택리스 카드 결제 (€7.25).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 13)</strong></td>
-              <td>사그라다 파밀리아 ➔ 레이알 광장</td>
-              <td>약 1.9km / 18분</td>
-              <td>메트로 L2+L3 / 택시</td>
-              <td>L2 Sagrada Família ➔ Passeig de Gràcia 환승 L3 Liceu (T-Casual 사용).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 13)</strong></td>
-              <td>레이알 광장 ➔ 카르날 스테이크</td>
-              <td>약 2.0km / 10분</td>
-              <td><span class="tag-badge tag-red">메트로 L3</span> / 택시</td>
-              <td>Liceu역 ➔ Diagonal역 하차 도보 5분 (T-Casual) 또는 택시 (약 €7~€9).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 14)</strong></td>
-              <td>시우타데야 공원 ➔ 살 마르 (해변)</td>
-              <td>약 1.8km / 15분</td>
-              <td>도보 산책 / 버스 V21·V27</td>
-              <td>포트 벨 경유 해변 도보 산책 권장, 다리 피로 시 버스 탑승 (T-Casual).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 14)</strong></td>
-              <td>바르셀로네타 해변 ➔ 바 카녜테</td>
-              <td>약 2.1km / 12분</td>
-              <td>도보 산책 / 버스 D20 / 택시</td>
-              <td>콜럼버스 탑 방향 산책 또는 버스 D20/59번 탑승 (22:30 심야 워크인 공략).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 15)</strong></td>
-              <td>고딕(자전거 반납) ➔ 라 푸비야</td>
-              <td>약 3.2km / 12분</td>
-              <td><span class="tag-badge tag-red">메트로 L3 (Liceu ➔ Fontana)</span></td>
-              <td>L3 직통 12분 소요 (Fontana역 하차 후 도보 4분, T-Casual 1회 사용).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 15)</strong></td>
-              <td>그라시아 ➔ 아레나 몰 & 몬주익</td>
-              <td>약 3.8km / 12분</td>
-              <td><span class="tag-badge tag-red">메트로 L3 (Fontana ➔ Espanya)</span></td>
-              <td>환승 없이 직통 12분 소요 (에스파냐 역 1/2번 출구 앞 아레나 몰 직결).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 15)</strong></td>
-              <td>에스파냐 광장 ➔ 숙소(카탈루냐 역)</td>
-              <td>약 2.5km / 8분</td>
-              <td><span class="tag-badge tag-red">메트로 L1 또는 L3</span></td>
-              <td>분수쇼 관람 후 메트로 직통 복귀 (T-Casual 사용, 심야 안전 복귀).</td>
-            </tr>
-            <tr>
-              <td><strong>바르셀로나 (Day 16)</strong></td>
-              <td>카탈루냐 광장 ➔ 공항(BCN T1)</td>
-              <td>약 13km / 35분</td>
-              <td><span class="tag-badge tag-red">공항버스 Aerobús A1</span> / 택시</td>
-              <td>광장 앞 승강장 탑승 (왕복권/카드) 또는 숙소 앞 택시(약 €30~€35, 25분).</td>
-            </tr>
+            <tr><td><span class="status-badge st-owned">✅ 보유</span></td><td><strong>러브투드림 스와들업 라이트 0.2 TOG S</strong></td><td>초여름 출산에 딱 맞는 두께. 세탁 대비 1장만 추가 고려</td></tr>
+            <tr><td><span class="status-badge st-owned">✅ 보유</span></td><td><strong>밤부베베 시그니처 거즈손수건 10장</strong></td><td>시작 수량 OK. 실사용(가제 20+밤부 20) 고려해 10~20장 추가 권장</td></tr>
+            <tr><td><span class="status-badge st-owned">✅ 보유</span></td><td><strong>밤부베베 아기모자 · 요루거즈 멀티블랭킷 S</strong></td><td>여름 이불·겉싸개 대용으로 충분. 두꺼운 겉싸개 구매 불필요</td></tr>
+            <tr><td><span class="status-badge st-owned">✅ 확정</span></td><td><strong>브라운 IRT6520 · 마더케이 네일케어 4종</strong></td><td>그대로 사용 (체온계 렌즈필터 LF40만 챙기기)</td></tr>
+            <tr><td><span class="status-badge st-owned">✅ 확정</span></td><td><strong>피지오머 베이비 · 비판텐 · 휴비딕 HT-7 · 에스트라 로션</strong></td><td>그대로 사용 (피지오머·비판텐은 약국 구매)</td></tr>
+            <tr><td><span class="status-badge st-pending">🟡 고민중</span></td><td><strong>기저귀갈이대: 소베맘 3세대 vs 도노도노 4세대</strong></td><td>가성비 접이식(소베맘 10만) vs 하드바디 트롤리형(도노도노 18.9만) 비교</td></tr>
+            <tr><td><span class="status-badge st-pending">🟡 계획</span></td><td><strong>베이비브레짜 분유제조기</strong></td><td>라비킷 분유포트 + 픽셀 소독기와 함께 맘마존 구성 계획</td></tr>
           </tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <!-- 3. 포르투갈 & 스페인 도시별 관광세(숙박세) 총정리 -->
-    <div class="info-card">
-      <div class="info-card-header">🏨 포르투갈 & 스페인 도시별 관광세(숙박세) 총정리</div>
-      <p style="font-size:0.83rem; color:var(--text-muted); margin-bottom:6px;">관광세는 예약 플랫폼(아고다 등) 사전 결제에 포함되지 않으며, 호텔 체크인(또는 체크아웃) 시 프런트에서 신용카드나 현금으로 별도 현장 결제합니다.</p>
-      <div class="table-responsive">
-        <table class="custom-table">
-          <thead>
-            <tr>
-              <th>국가</th>
-              <th>도시</th>
-              <th>1인 1박 기준 요금</th>
-              <th>2인 1박 요금 (합산)</th>
-              <th>부과 기준 및 상한 규정</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>🇵🇹 포르투갈</td>
-              <td><strong>리스본 (Lisbon)</strong></td>
-              <td>€4.00</td>
-              <td>€8.00</td>
-              <td>만 13세 이상 부과, 숙소당 최대 7박까지만 청구 (최대 €28/인).</td>
-            </tr>
-            <tr>
-              <td>🇵🇹 포르투갈</td>
-              <td><strong>포르투 (Porto)</strong></td>
-              <td>€3.00</td>
-              <td>€6.00</td>
-              <td>만 13세 이상 부과, 숙소당 최대 7박까지만 청구 (가이아 지역도 유사).</td>
-            </tr>
-            <tr>
-              <td>🇪🇸 스페인</td>
-              <td><strong>세비야 (Seville)</strong></td>
-              <td><span class="tag-badge tag-green">€0 (면제)</span></td>
-              <td><span class="tag-badge tag-green">€0</span></td>
-              <td>안달루시아 자치주는 관광세 규정이 없어 추가 청구 없음.</td>
-            </tr>
-            <tr>
-              <td>🇪🇸 스페인</td>
-              <td><strong>그라나다 (Granada)</strong></td>
-              <td><span class="tag-badge tag-green">€0 (면제)</span></td>
-              <td><span class="tag-badge tag-green">€0</span></td>
-              <td>안달루시아 자치주는 관광세 규정이 없어 추가 청구 없음.</td>
-            </tr>
-            <tr>
-              <td>🇪🇸 스페인</td>
-              <td><strong>바르셀로나 (Barcelona)</strong></td>
-              <td>약 €6.75 ~ €7.00 (3성급)</td>
-              <td>약 €13.50 ~ €14.00</td>
-              <td>카탈루냐 주세 + 바르셀로나 시 할증 합산 청구 (만 17세 이상, 최대 7박 한도).</td>
-            </tr>
-          </tbody>
-        </table>
+    <!-- 2. Pregnancy Weeks -->
+    <section class="sec-block" id="sec-pregnancy">
+      <div class="sec-header">
+        <h2>🤰 임신 14주 ~ 40주 주차별 검사 &amp; 주의사항</h2>
+        <span class="sec-sub">대한산부인과학회 · 질병관리청 · 보건복지부 기준</span>
       </div>
-      <div style="margin-top:12px; background:#fffbeb; border-left:4px solid #d97706; padding:12px 14px; border-radius:0 8px 8px 0; font-size:0.85rem; color:#92400e; line-height:1.55;">
-        💡 <strong>바르셀로나 숙박세 실전 팁:</strong><br>
-        바르셀로나 숙소인 <strong>호텔 데니트(Hotel Denit, 3성급)</strong> 기준 <strong>4박</strong>을 체류하시므로, <strong>2인 총합 약 €54 ~ €56 내외</strong>가 체크인 시 프런트 결제 금액으로 청구됩니다. 해외 결제용 신용카드로 간편하게 결제하실 수 있습니다.
+      <div class="week-grid">
+        <div class="week-card current">
+          <div class="week-title">14~16주 (현재 · 12월)</div>
+          <ul class="week-list">
+            <li><strong>15~18주 쿼드검사:</strong> 2차 기형아 혈액 선별검사</li>
+            <li><strong>16주 영양제 전환:</strong> 단독 엽산 마무리 ➔ <strong>철분·오메가3 시작</strong></li>
+            <li>입덧 완화기 체중 급증 주의, 중기 치과 스케일링 권장</li>
+          </ul>
+        </div>
+        <div class="week-card">
+          <div class="week-title">17~23주 (1월~2월 초)</div>
+          <ul class="week-list">
+            <li><strong>18~22주 정밀 초음파:</strong> 장기·기형·태반·양수 정밀 확인</li>
+            <li><strong>20주 칼슘 추가:</strong> 철분과 최소 <strong>2시간 간격 분리</strong> 복용!</li>
+            <li>산후조리원 및 정부지원 산후도우미 업체 사전 예약</li>
+          </ul>
+        </div>
+        <div class="week-card">
+          <div class="week-title">24~27주 (2월 중~3월 초)</div>
+          <ul class="week-list">
+            <li><strong>24~28주 임당검사(OGTT):</strong> 빈혈 수치 체크 및 입체 초음파</li>
+            <li>검사 전날 과도한 단순당(과일·주스·빵) 섭취 자제</li>
+            <li>튼살 관리 및 왼쪽 옆으로 눕는 수면 자세(바디필로우)</li>
+          </ul>
+        </div>
+        <div class="week-card">
+          <div class="week-title">28~35주 (3월 중~4월 말)</div>
+          <ul class="week-list">
+            <li>28주 이후 <strong>2주 간격</strong> 정기 진찰 (태위·양수량 체크)</li>
+            <li><strong>34~36주 오메가3 중단:</strong> 출산 시 지혈 방해 우려</li>
+            <li><strong>35~37주 백일해(Tdap):</strong> 산모·배우자·조부모 함께 접종</li>
+          </ul>
+        </div>
+        <div class="week-card">
+          <div class="week-title">36~40주 (5월 · 출산 임박)</div>
+          <ul class="week-list">
+            <li>매주 진찰, GBS(B형 연쇄상구균) · 태동검사(NST)</li>
+            <li>아기방 에어컨 청소, 아기옷 세탁, 현관 앞 출산가방 대기</li>
+            <li><strong>즉시 내원:</strong> 파수(샤워 금지), 5분 간격 진통, 시력 이상·심한 두통</li>
+          </ul>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Helpful Tips -->
-    <div class="info-box">
-      <strong>💡 여행지 현장 활용 팁</strong><br>
-      • <strong>모바일 홈 화면 바로가기 추가:</strong> 스마트폰 브라우저(Safari 또는 Chrome) 메뉴에서 <strong>'홈 화면에 추가'</strong>를 선택하시면 앱처럼 원터치로 실행하실 수 있습니다.<br>
-      • <strong>구글 지도 연동:</strong> 각 일정의 <strong>'장소명 📍'</strong> 링크를 터치하시면 구글 지도 앱으로 즉시 연결되어 현장 길찾기 및 도보 내비게이션으로 바로 활용됩니다.
-    </div>
-  </div>
+    <!-- 3. Supplements -->
+    <section class="sec-block" id="sec-supplements">
+      <div class="sec-header">
+        <h2>💊 임산부 필수 영양제 6종 (인기템 &amp; 구매링크)</h2>
+        <span class="sec-sub">복용 시기 · 중단 시점 · 대안 비교</span>
+      </div>
+      <div class="items-list" id="list-supplements"></div>
+    </section>
 
-  <footer>
-    2026 Portugal & Spain Travel Guide · GitHub Pages Deployed
-  </footer>
+    <!-- 4. Category A ~ G -->
+    <section class="sec-block" id="sec-A">
+      <div class="sec-header">
+        <h2>🍼 A. 수유 · 이유 준비</h2>
+        <span class="sec-sub">맘마존 핵심 · 릴스3 &amp; 릴스1 반영</span>
+      </div>
+      <div class="items-list" id="list-A"></div>
+      <div class="note-box">💡 <strong>이유식(6개월~)</strong> 용품(마스터기·식판·턱받이)은 출산 전에 미리 살 필요 없으며 2027년 하반기에 준비해도 충분합니다.</div>
+    </section>
+
+    <section class="sec-block" id="sec-B">
+      <div class="sec-header">
+        <h2>🧷 B. 기저귀 · 위생 · 케어</h2>
+        <span class="sec-sub">소베맘 vs 도노도노 · 약국 필수템 포함</span>
+      </div>
+      <div class="items-list" id="list-B"></div>
+    </section>
+
+    <section class="sec-block" id="sec-C">
+      <div class="sec-header">
+        <h2>🛁 C. 목욕 · 스킨케어</h2>
+        <span class="sec-sub">슈너글 욕조 · 두리 vs 허그베어 · 밤부 손수건</span>
+      </div>
+      <div class="items-list" id="list-C"></div>
+    </section>
+
+    <section class="sec-block" id="sec-D">
+      <div class="sec-header">
+        <h2>🛏️ D. 수면 · 침구 · 가구</h2>
+        <span class="sec-sub">0.2 TOG 여름 기준 · 메쉬 통기성 우선</span>
+      </div>
+      <div class="items-list" id="list-D"></div>
+    </section>
+
+    <section class="sec-block" id="sec-E">
+      <div class="sec-header">
+        <h2>👕 E. 의류 · 패브릭 (초여름 기준)</h2>
+        <span class="sec-sub">배냇저고리 최소화 · 반팔/민소매 바디슈트 중심</span>
+      </div>
+      <div class="items-list" id="list-E"></div>
+    </section>
+
+    <section class="sec-block" id="sec-F">
+      <div class="sec-header">
+        <h2>🚗 F. 외출 · 이동</h2>
+        <span class="sec-sub">카시트(퇴원 필수) · 유모차 · 3D메쉬 아기띠</span>
+      </div>
+      <div class="items-list" id="list-F"></div>
+    </section>
+
+    <section class="sec-block" id="sec-G">
+      <div class="sec-header">
+        <h2>🧺 G. 세탁 · 살균 · 실내 환경</h2>
+        <span class="sec-sub">무향 중성세제 · 제습/에어컨 사전 점검</span>
+      </div>
+      <div class="items-list" id="list-G"></div>
+    </section>
+
+    <!-- 5. Summer Checklist & Priority -->
+    <section class="sec-block" id="sec-summer">
+      <div class="sec-header">
+        <h2>☀️ 5월말~6월 초여름 출산 특화 체크 &amp; 구매 우선순위</h2>
+        <span class="sec-sub">언제 무엇을 먼저 살까?</span>
+      </div>
+
+      <ul class="week-list" style="margin-bottom: 16px;">
+        <li><strong>속싸개·이불:</strong> 0.2 TOG 스와들업(보유) + 얇은 거즈 블랭킷이면 충분. 누빔 이불·두꺼운 겉싸개 구매 금지.</li>
+        <li><strong>의류:</strong> 두꺼운 배냇저고리 대신 반팔·민소매 배냇수트/바디수트 3~5장. 모자·양말은 냉방 대비 1~2개.</li>
+        <li><strong>실내 온습도:</strong> 아기방 22~24℃, 습도 50~60%. 에어컨 바람 직풍 차단, 온습도계(HT-7)로 수시 확인.</li>
+        <li><strong>목욕·발진:</strong> 물 38℃. 땀·접힌 살(목·겨드랑이·사타구니) 건조가 1순위, 발진 시 비판텐/데시틴 + 미니 선풍기 건조.</li>
+        <li><strong>외출·모기:</strong> 낮 뜨거운 시간 피해 오전 10시 전·오후 5시 이후 산책. 기피제 대신 유모차 모기장 등 물리적 차단.</li>
+      </ul>
+
+      <div class="priority-grid">
+        <div class="priority-card">
+          <h3>1️⃣ 출산 전 반드시 (5월까지)</h3>
+          <ul class="week-list">
+            <li><strong>수유:</strong> 분유제조기·포트·소독기·젖병·세척솔 (A-1~6)</li>
+            <li><strong>위생:</strong> 기저귀 1~2팩, 물티슈, 갈이대, 체온계, 네일, 온습도계</li>
+            <li><strong>목욕:</strong> 욕조, 타월, 로션, 바스, 천기저귀 (C-1, C-4~8)</li>
+            <li><strong>수면·의류:</strong> 침대, 모빌, 바운서, 배냇수트 3~5장</li>
+            <li><strong>외출·세탁:</strong> 카시트(퇴원 필수), 아기띠/유모차, 아기세제</li>
+          </ul>
+        </div>
+        <div class="priority-card">
+          <h3>2️⃣ 출산 후 1~2개월 내</h3>
+          <ul class="week-list">
+            <li>샤워핸들 + 목욕의자 (앉는 힘 생기는 6개월부터)</li>
+            <li>놀이매트 (크림하우스 등, 뒤집기 전후)</li>
+            <li>백색소음기, 기저귀 휴지통, 기저귀가방</li>
+          </ul>
+        </div>
+        <div class="priority-card">
+          <h3>3️⃣ 나중 (6개월 이후)</h3>
+          <ul class="week-list">
+            <li>이유식 용품 (마스터기·식판·턱받이)</li>
+            <li>범보의자, 휴대용 유모차</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
 </div>
+
+<script>
+const SUPPLEMENTS = [
+  {
+    id: "S-1", status: "owned",
+    name: "솔가 엽산 400 / 800",
+    price: "약 1~2만원대",
+    use: "임신 전 ~ 15주 (태아 신경관 결손 예방)",
+    reason: "14주 현재 마무리 단계. 알약이 매우 작아 입덧 시기에도 삼키기 편한 스테디셀러. 대안: 활성형 엽산(프리솔라·락티브·쁘띠앤) 또는 보건소 무료 엽산.",
+    img: "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0001/A00000001231916ko.jpg?l=ko&QT=85&SF=webp&sharpen=1x0.5",
+    naver: "솔가 엽산 400", coupang: "솔가 엽산 400"
+  },
+  {
+    id: "S-2", status: "buy",
+    name: "차병원 닥터프로그램 마더스케어 (2단계 철분)",
+    price: "약 3~4만원대",
+    use: "16주 시작 ~ 출산 후 2~3개월 (모체 빈혈·태아 산소 공급)",
+    reason: "곧 16주 진입 시 필수 시작! 산부인과 의료진 설계로 선호도 최상위. 대안: 위장장애 시 인테로 헤마 부스터·액상 철분(볼그레), 보건소 무료 철분제.",
+    img: "https://product-image.kurly.com/hdims/resize/%5E%3E720x%3E936/cropcenter/720x936/quality/85/src/product/image/63402c23-dccf-4bac-8eb2-cf3af3ad9a39.jpg",
+    naver: "차병원 닥터프로그램 마더스케어", coupang: "차병원 마더스케어"
+  },
+  {
+    id: "S-3", status: "buy",
+    name: "솔가 비타민 D3 (1000 / 2200 IU)",
+    price: "약 1~2만원대",
+    use: "임신 전 기간 ~ 출산 후 수유기 (칼슘 흡수·면역력)",
+    reason: "임산부 대부분 부족해 상시 섭취. 대안: 쏜리서치·나우푸드 또는 드롭형 비타민D.",
+    img: "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/10/0000/0010/A00000010441716ko.jpg?l=ko&QT=85&SF=webp&sharpen=1x0.5",
+    naver: "솔가 비타민 D3", coupang: "솔가 비타민 D3"
+  },
+  {
+    id: "S-4", status: "buy",
+    name: "쁘띠앤 식물성 rTG 국민 오메가3",
+    price: "약 3만원대",
+    use: "13~16주 시작 ~ 34주 일시 중단 (두뇌·망막 발달)",
+    reason: "미세조류 유래 식물성이라 중금속·어취 걱정 적음. 출산 2~3주 전(34~36주)엔 지혈 방해 우려로 중단 필수. 대안: 종근당 아이오메가·레이델.",
+    img: "https://m.apharmhealth.co.kr/web/product/big/202603/9c88a293d6cbc1557da06812b1f7f4bf.png",
+    naver: "쁘띠앤 국민 오메가3", coupang: "쁘띠앤 오메가3"
+  },
+  {
+    id: "S-5", status: "buy",
+    name: "쁘띠앤 리포좀 칼마디 (칼슘·마그네슘·비타민D)",
+    price: "약 3만원대",
+    use: "20주 시작 ~ 수유기 (태아 골격·산모 다리 쥐 예방)",
+    reason: "흡수율 높인 리포좀 제형. 철분과 흡수를 방해하므로 최소 2시간 간격 분리 복용! 대안: 닥터에디션·뉴트원 칼마디.",
+    img: "https://m.apharmhealth.co.kr/web/product/big/202603/f0ccb1bc453bc3f0b213188c5c291692.png",
+    naver: "쁘띠앤 칼마디", coupang: "쁘띠앤 칼마디"
+  },
+  {
+    id: "S-6", status: "buy",
+    name: "쎌바이오텍 듀오락 유산균 (또는 엘레뉴 2단계 올인원)",
+    price: "약 3~5만원대",
+    use: "전 기간 ~ 출산 후 (철분제 변비 완화·장건강)",
+    reason: "16주 철분제 시작 시 변비 예방에 필수. 여러 알 챙기기 번거로우면 바이엘 엘레뉴 2단계 올인원으로 통합 가능.",
+    img: "https://www.duolac.co.kr/shopimages/cbtis/0060010000422.jpg",
+    naver: "듀오락 유산균", coupang: "바이엘 엘레뉴 2단계"
+  }
+];
+
+const CATEGORIES = {
+  A: [
+    { id:"A-1", status:"pending", name:"베이비브레짜 분유제조기 (Formula Pro Advanced)", price:"309,000원", use:"새벽 수유 버튼 1번으로 7초 조유", reason:"릴스3 1번. 물 온도·분유량 자동, 국내 정식 KC인증. 대안: 분유포트 + 전동 쉐이커.", img:"https://babybrezza.kr/web/product/big/202509/356feb1e114fe78a1803997e36456862.jpg", official:"https://babybrezza.kr/product/%EB%B6%84%EC%9C%A0%EC%A0%9C%EC%A1%B0%EA%B8%B0-%EB%B8%94%EB%9E%99-%EA%B9%94%EB%95%8C%EA%B8%B0-2%EA%B0%9C-%EC%82%AC%EC%9D%80%ED%92%88/156/", naver:"베이비브레짜 분유제조기" },
+    { id:"A-2", status:"buy", name:"라비킷 분유포트", price:"199,000원", use:"100℃ 끓인 물 적정 온도 유지", reason:"릴스3 2번. 물통분리 출수형이라 물 갈기가 쉬움. 대안: 보르르·쿠첸 분유포트.", img:"https://lavikit.com/web/product/big/202610/a8724795f1d34321f81329f4293d5ee2.jpg", official:"https://lavikit.com/product/%EB%9D%BC%EB%B9%84%ED%82%B7-%EB%B6%84%EC%9C%A0%ED%8F%AC%ED%8A%B8/287/", naver:"라비킷 분유포트" },
+    { id:"A-3", status:"buy", name:"폴레드 픽셀 UVC LED 젖병소독기", price:"378,000원", use:"젖병·식기·장난감 살균 및 보관", reason:"릴스3 3번. UVC LED로 램프 교체 부담 적음. 여름철 건조+보관 필수. 대안: 유팡 시그니처.", img:"https://poled.co.kr/web/product/big/202607/3026eb0835f000f8ff01f61e8e58dd02.png", official:"https://poled.co.kr/product/%ED%94%BD%EC%85%80-uvc-led-%EC%A0%96%EB%B3%91%EC%86%8C%EB%8F%85%EA%B8%B0/654/", naver:"폴레드 픽셀 젖병소독기" },
+    { id:"A-4", status:"buy", name:"베이비브레짜 올인원 젖병세척기", price:"399,000원", use:"젖병 세척+건조+소독 올인원", reason:"릴스1 1번(후기 907건). 대안: 집에 식기세척기가 있으면 젖병 코스로 대체해 생략 가능.", img:"https://babybrezza.kr/web/product/big/202509/07b6c7c4dcb98e3639172d52185adf34.jpg", official:"https://babybrezza.kr/product/%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%A0%96%EB%B3%91%EC%84%B8%EC%B2%99%EA%B8%B0-%EB%B8%94%EB%9E%99/159/", naver:"베이비브레짜 젖병세척기" },
+    { id:"A-5", status:"buy", name:"닥터브라운 옵션스 플러스 와이드넥 유리젖병 150ml 2P", price:"44,500원", use:"신생아 첫 젖병(60~80ml)", reason:"유리는 냄새·변색이 적음. 아기 호불호 대비 150ml 2개로 시작 후 추가. 대안: 더블하트 PPSU, 헤겐.", img:"https://drbrownkorea.com/web/product/big/202607/435ab9e1b77aaa7859aa0c8d031db1b9.jpg", official:"https://drbrownkorea.com/product/%EB%8B%A5%ED%84%B0%EB%B8%8C%EB%9D%BC%EC%9A%B4-%EC%98%B5%EC%85%98%EC%8A%A4-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%99%80%EC%9D%B4%EB%93%9C%EB%84%A5-%EB%B2%A0%EC%9D%B4%EC%A7%81-%EC%9C%A0%EB%A6%AC-%EC%A0%96%EB%B3%91-150ml-2p/121/category/84/display/1/", naver:"닥터브라운 와이드넥 유리젖병 150ml" },
+    { id:"A-6", status:"buy", name:"마더케이 회전형 세척솔 + 젖병세정제 세트", price:"27,000원", use:"젖병·젖꼭지 손목 부담 없는 세척", reason:"회전형 손잡이 + 스펀지 2종 + 실리콘 1개 + 거품형 세정제 리필 구성.", img:"https://motherkmall.co.kr/web/upload/share-image-1-589191267e791204be93ea91df942658.jpg", official:"https://www.motherkmall.co.kr/product/%EC%86%90%EB%AA%A9%EC%9D%84-%EC%A7%80%EC%BC%9C%EC%A3%BC%EB%8A%94-%ED%9A%8C%EC%A0%84%ED%98%95-%EC%84%B8%EC%B2%99%EC%86%94%EC%A0%96%EB%B3%91%EC%84%B8%EC%A0%95%EC%A0%9C-%EA%B1%B0%ED%92%88%ED%98%95-%EB%B3%B8%ED%92%88%EB%A6%AC%ED%95%84-%EC%A6%9D%EC%A0%95-%EA%B5%AC%EC%84%B1-%EC%8A%A4%ED%8E%80%EC%A7%80-%EC%A0%96%EB%B3%91%EC%86%94-2%EC%A2%85-2%EA%B0%9C%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%A0%96%EB%B3%91%EC%86%94-1%EA%B0%9C/7202/", naver:"마더케이 회전형 세척솔" },
+    { id:"A-7", status:"buy", name:"스펙트라 S2 Pro 유축기", price:"165,000원", use:"모유수유 시 유축·직수 병행", reason:"병원급 국민 유축기. 휴대 필요 시 웨어러블3(159,000원)도 대안. 조리원·보건소 대여 확인 후 구매 추천.", img:"https://ecimg.cafe24img.com/pg2711b36027444047/uzin2026/web/product/big/20260806/d1b11f1945916786b5c5f0475db4dbc9.jpg", official:"https://spectrababy.co.kr/product/s2-pro-%EC%9C%A0%EC%B6%95%EA%B8%B0/74/category/51/display/1/", naver:"스펙트라 S2 Pro" },
+    { id:"A-8", status:"buy", name:"이몽 역류방지쿠션·수유쿠션", price:"114,000원", use:"수유 자세 잡기, 트림 후 역류 방지", reason:"신생아~2개월 최다 사용. 위생(커버 세탁) 중요. 밤잠 수면용 사용은 금지! 대안: 로토토베베(당근 추천).", img:"https://emong.kr/web/product/big/202604/9949dc334bb04d77c1919e062536a4e0.jpg", official:"https://emong.kr/product/%EC%9D%B4%EB%AA%BD-%EC%95%84%EA%B8%B0-%EC%97%AD%EB%A5%98%EB%B0%A9%EC%A7%80%EC%BF%A0%EC%85%98-%EC%97%AD%EB%B0%A9%EC%BF%A0-%EC%95%84%EA%B8%B0%EC%B9%A8%EB%8C%80-%EC%88%98%EC%9C%A0%EC%BF%A0%EC%85%98-%EC%8B%A0%EC%83%9D%EC%95%84/181/category/1/display/5/", naver:"이몽 역류방지쿠션" },
+    { id:"A-9", status:"buy", name:"필립스 아벤트 울트라소프트 쪽쪽이 (0~6개월)", price:"1만원대", use:"잠들기·진정용 공갈젖꼭지", reason:"날개가 부드러워 볼 자국이 적음. 위생상 4주마다 교체 권장. 아기 호불호 있으니 1팩만 먼저.", img:"https://images.philips.com/is/image/philipsconsumer/25a93e063efc4cca9756ac5500ac1174?$png$&wid=1200&hei=630", official:"https://www.philips.co.kr/c-m-mo/pacifiers", naver:"필립스 아벤트 울트라소프트 쪽쪽이" },
+    { id:"A-10", status:"buy", name:"마더케이 신생아 젖병세척용품 패키지", price:"모음전", use:"젖병 건조대 + 집게 + 스펀지솔", reason:"소독기와 별개로 손세척 후 물기 빼고 말리는 자리 필요.", img:"", official:"https://motherkmall.co.kr/category/%EC%84%B8%ED%83%81%EC%84%B8%EC%B2%99/28/", naver:"마더케이 젖병 건조대 집게" }
+  ],
+  B: [
+    { id:"B-1", status:"buy", name:"하기스 네이처메이드 1단계 (3~4.5kg)", price:"1~2팩만", use:"신생아 기저귀", reason:"1단계는 금방 작아지므로 1~2팩만! 2단계를 여유 있게. 6월생은 통기성 좋은 썸머 라인도 고려.", img:"", official:"https://www.momq.co.kr/brandShop/huggies", naver:"하기스 네이처메이드 1단계" },
+    { id:"B-2", status:"buy", name:"그린핑거 아기 물티슈 (오리지널 엠보싱)", price:"대용량+휴대용", use:"기저귀 교체·손·얼굴", reason:"도톰한 엠보싱. 개봉 후 1개월 내 사용 권장.", img:"", official:"https://www.yuhan-kimberly.co.kr/product/brand/greenfinger", naver:"그린핑거 아기 물티슈" },
+    { id:"B-3", status:"pending", name:"소베맘 3세대 원터치 기저귀교환대", price:"106,900원", use:"서서 기저귀 교환 (접이식 가성비)", reason:"10만원대 가성비, 5~6개월 뒤 중고 처분 쉬움. 조립식 특성상 약간의 유격은 정상.", img:"https://ibabypark.com/web/product/big/202502/d85e698d7817e10a903ee7dc95facbff.jpg", official:"https://ibabypark.com/product/%EC%86%8C%EB%B2%A0%EB%A7%98-3%EC%84%B8%EB%8C%80-%EB%8D%94-%EB%89%B4-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%86%94%EB%A6%AC%EB%93%9C-%EC%9B%90%ED%84%B0%EC%B9%98-%EA%B8%B0%EC%A0%80%EA%B7%80%EA%B5%90%ED%99%98%EB%8C%80/1883/", naver:"소베맘 3세대 기저귀교환대" },
+    { id:"B-4", status:"pending", name:"도노도노 4세대 아기 트롤리 기저귀갈이대 + 방수패드", price:"189,000원", use:"서서 기저귀 교환 (하드 바디)", reason:"높이 83cm, 3면 통판 60kg 지지, 방수패드 포함. 갈이대 졸업 후 트롤리로 전환 가능.", img:"https://img.essenlue.com/product_img/P5832_20250910093426312_c6.jpg", official:"https://www.whittlestore.com/views/shop/shopview?pack_content_id=5832", naver:"도노도노 4세대 기저귀갈이대" },
+    { id:"B-5", status:"owned", name:"브라운 써모스캔 IRT6520 귀적외선 체온계", price:"보유/확정", use:"신생아 발열 측정", reason:"이미 보유. 야간 조명·메모리 기능. 소모품 렌즈필터(LF40)만 챙기세요.", img:"https://kr.braunhealthcare.com/wp-content/uploads/2023/02/IRT6520_hero.jpg", official:"https://kr.braunhealthcare.com/product/thermoscan-7-irt6520/", naver:"브라운 체온계 렌즈필터 LF40" },
+    { id:"B-6", status:"owned", name:"마더케이 영유아 네일케어+핀셋 4종세트", price:"14,500원 (확정)", use:"손톱·코·귀 케어", reason:"이미 확정. 가위형+핀셋형 케이스 포함.", img:"https://motherkmall.co.kr/web/upload/share-image-1-589191267e791204be93ea91df942658.jpg", official:"https://motherkmall.co.kr/category/%EB%84%A4%EC%9D%BC%EC%BC%80%EC%96%B4/43/", naver:"마더케이 네일케어 4종" },
+    { id:"B-7", status:"buy", name:"노시부 프로 전동식 콧물흡입기", price:"297,600원", use:"코 막힘·콧물 제거", reason:"신생아부터 쓰는 대표 제품. 소음이 다소 있음. 대안: 노스클린 등 저가형(흡입력 차이).", img:"", official:"https://www.coupang.com/vp/products/9507008535", naver:"노시부 프로 콧물흡입기" },
+    { id:"B-8", status:"owned", name:"피지오머 베이비 (식염수 네뷸라이저)", price:"약국 구매", use:"코 세척·건조한 코 완화", reason:"보유/확정. 온라인 배송 불가이므로 추가 시 약국 구매.", img:"", official:"", naver:"" },
+    { id:"B-9", status:"owned", name:"비판텐 연고 (또는 데시틴)", price:"약국 구매", use:"기저귀 발진 케어", reason:"보유/확정. 일반 발진엔 비판텐, 진물 나는 발진엔 데시틴. 약국 구매.", img:"", official:"", naver:"" },
+    { id:"B-10", status:"owned", name:"휴비딕 디지털 온습도계 HT-7", price:"보유/확정", use:"실내 온·습도 관리", reason:"이미 정함. 아기방 22~24℃ · 습도 50~60% 유지용.", img:"https://ecimg.cafe24img.com/pg854b56873217008/hubdickr/web/product/big/20260316/7f1f35750e9183026c7e74f43090eaae.jpg", official:"https://hubdic.co.kr/product/%EB%94%94%EC%A7%80%ED%84%B8-%EC%98%A8%EC%8A%B5%EB%8F%84%EA%B3%84-ht-7/47", naver:"휴비딕 온습도계 HT-7" },
+    { id:"B-11", status:"buy", name:"센스큐 올케이 29L 냄새차단 휴지통", price:"49,800원", use:"기저귀 전용 휴지통", reason:"여름엔 냄새·날파리 때문에 체감이 큼. 대안: 이지캔 4중차단 27L(37,500원). 출산 후 1~2개월 내 구매 가능.", img:"https://senseq.co.kr/web/product/big/202605/6496b1d6a95c9ea8c51e6b2f065ff915.png", official:"https://senseq.co.kr/product/%EC%98%AC%EC%BC%80%EC%9D%B4-29l-%EB%83%84%EC%83%88%EC%B0%A8%EB%8B%A8-%ED%9C%B4%EC%A7%80%ED%86%B5/273/", naver:"센스큐 올케이 휴지통" }
+  ],
+  C: [
+    { id:"C-1", status:"buy", name:"슈너글 국민 아기욕조 (온도감지 배수플러그)", price:"64,000원", use:"신생아~12개월 통목욕", reason:"릴스1 5번. 38℃ 넘으면 플러그 색상 변화, 120° 등받이+엉덩이 범퍼로 한 손 목욕 수월.", img:"https://www.whittlestore.com/_vir0001/pack_product_img/P3327_20261029090613889_54.jpg", official:"https://www.whittlestore.com/views/shop/shopview?pack_content_id=3327", naver:"슈너글 아기욕조" },
+    { id:"C-2", status:"buy", name:"두리 안전 핸들 + 유아목욕의자 (아이보리)", price:"69,900원", use:"앉혀서 샤워·엉덩이 씻기기 (6개월~)", reason:"릴스2 아이템. 물 받지 않고 샤워해 손목·허리 부담 절감. (앉는 힘 생기는 6개월 이후 출산 후 구매)", img:"https://cafe24.poxo.com/ec01/durimall1/aTohBGrn9Loen/ATLMSSDSGwVStl68Ge03063gn2SZEE/DmI3qN++QqInX0ZERnuWc6pyDsx5aP78XFVsWEFVw==/_/web/product/big/202510/f1cdc97b2107217920c079dbe90af806.jpg", official:"https://durimall.co.kr/product/%EC%95%88%EC%A0%84-%EC%83%A4%EC%9B%8C-%EB%AA%A9%EC%9A%A9-%ED%95%B8%EB%93%A4-%EC%9D%98%EC%9E%90/668/", naver:"두리 안전 샤워 목욕 핸들" },
+    { id:"C-3", status:"pending", name:"폴레드 NEW 허그베어 샤워 목욕 핸들 (대안)", price:"74,900원", use:"아기비데 · 샤워핸들", reason:"C-2의 대안. 4단계 높이·팔걸이 조절, 곰돌이형 지지대.", img:"https://poled.co.kr/web/product/big/202508/005e6bc26ebbeb367886d8cbf69c5e34.jpg", official:"https://poled.co.kr/product/new-%ED%97%88%EA%B7%B8%EB%B2%A0%EC%96%B4-%EC%83%A4%EC%9B%8C-%EB%AA%A9%EC%9A%A9-%ED%95%B8%EB%93%A4-%EC%95%84%EA%B8%B0%EB%B9%84%EB%8D%B0/113/", naver:"폴레드 허그베어" },
+    { id:"C-4", status:"buy", name:"밤부베베 톡톡 목욕타월 (온마을 II)", price:"39,000원", use:"목욕 후 감싸기 · 속싸개 겸용", reason:"밤부 소재라 부드럽고 흡수 좋음. 여름철 속싸개 겸용으로 활용도 높음.", img:"https://ecimg.cafe24img.com/pg2207b53125527044/bamboobebe1/web/product/big/20260109/687e1dc09624d99a2e8253cbb2cf12c9.jpg", official:"https://bamboo-bebe.com/product/detail.html?product_no=159", naver:"밤부베베 톡톡 목욕타월" },
+    { id:"C-5", status:"owned", name:"밤부베베 시그니처 거즈손수건 퓨어 10장", price:"21,000원 (10장 보유)", use:"얼굴·입·엉덩이 닦기", reason:"10장 보유 중. 실사용은 총 20~30장 필요하므로 10~20장 추가 여유분 권장.", img:"https://ecimg.cafe24img.com/pg2207b53125527044/bamboobebe1/web/upload/share-image-1-e8b481e65fd9bd3b59f11957a948a48a.jpg", official:"https://bamboo-bebe.com/category/%EC%86%90%EC%88%98%EA%B1%B4%EC%B2%9C%EA%B8%B0%EC%A0%80%EA%B7%80/340/", naver:"밤부베베 시그니처 거즈손수건" },
+    { id:"C-6", status:"owned", name:"에스트라 아토베리어365 로션 150ml", price:"28,050원 (확정)", use:"목욕 후 전신 보습", reason:"이미 정함. 무향·중성, 신생아 사용 가능. 여름엔 크림보다 로션이 적합.", img:"https://image.aestura.com/upload/product/1117_L.png", official:"https://www.aestura.com/web/product/view.do?prdSeq=1117", naver:"에스트라 아토베리어 365 로션" },
+    { id:"C-7", status:"buy", name:"궁중비책 베이비 샴푸&바스 350ml", price:"19,200원", use:"머리·몸 세정", reason:"약산성·저자극. 거품 목욕은 주 1~2회, 나머지는 물 목욕이면 충분.", img:"", official:"https://goongbe.com/product/list.html?cate_no=63", naver:"궁중비책 베이비 샴푸앤바스" },
+    { id:"C-8", status:"buy", name:"밤부베베 대나무 천기저귀 5장", price:"약 2~3만원대", use:"목욕수건 대용·받침·여름 이불", reason:"커뮤니티 정석(목욕수건=천기저귀 5장). 통기성 좋아 여름 얇은 이불로도 사용.", img:"https://ecimg.cafe24img.com/pg2207b53125527044/bamboobebe1/web/product/big/20260109/687e1dc09624d99a2e8253cbb2cf12c9.jpg", official:"https://bamboo-bebe.com/category/%EC%86%90%EC%88%98%EA%B1%B4%EC%B2%9C%EA%B8%B0%EC%A0%80%EA%B7%80/340/", naver:"밤부베베 천기저귀" },
+    { id:"C-9", status:"buy", name:"목욕 물막이 (샴푸캡)", price:"옵션 구성", use:"머리 감길 때 눈·귀 물 차단", reason:"릴스2 등장. 두리 핸들 구매 시 샴푸캡 세트 옵션으로 함께 구매 가능.", img:"", official:"https://durimall.co.kr/product/%EC%95%88%EC%A0%84-%EC%83%A4%EC%9B%8C-%EB%AA%A9%EC%9A%A9-%ED%95%B8%EB%93%A4-%EC%9D%98%EC%9E%90/668/", naver:"아기 샴푸캡" }
+  ],
+  D: [
+    { id:"D-1", status:"buy", name:"도노도노 키큰 신생아 이동식 아기침대", price:"209,000원", use:"신생아 수면 (0~9kg)", reason:"6단계 높이 조절, 바퀴 이동, 양쪽 메쉬창 통기성으로 여름 수면에 유리. (중고/대여도 인기)", img:"https://img.essenlue.com/product_img/P5407_20250318163020560_b0.jpg", official:"https://www.whittlestore.com/views/shop/shopview?pack_content_id=5407", naver:"도노도노 이동식 아기침대" },
+    { id:"D-2", status:"buy", name:"타이니러브 수더 메도우 모빌 (한글판)", price:"129,000원", use:"시각·청각 자극, 엄마 식사시간 확보", reason:"릴스1 2번. 흑백/컬러 겸용. 모빌 거부 아기도 있으므로 당근·대여 추천 1순위.", img:"https://www.mbaby.co.kr/shopimages/icooing/0230010000242.jpg", official:"https://www.mbaby.co.kr/m/product.html?branduid=1135552", naver:"타이니러브 모빌" },
+    { id:"D-3", status:"buy", name:"베이비뵨 바운서 비긴 (에어리 메쉬)", price:"280,000원", use:"낮 동안 아기 눕혀두기·달래기", reason:"릴스1 3번. 0~9개월, 자연 흔들림. 6월 출산이므로 반드시 메쉬 시트 선택. 당근 물량 많음.", img:"https://a.storyblok.com/f/187315/1500x2100/78a2fed020/002005-bouncer-begin-cream-airy-mesh-lifestyle-babybjorn-0638.jpg", official:"https://www.babybjorn.kr/products/baby-bouncers/bouncer-begin/", naver:"베이비뵨 바운서 메쉬" },
+    { id:"D-4", status:"buy", name:"크림하우스 프리2 폴더매트", price:"229,000원", use:"거실 놀이·뒤집기 매트", reason:"릴스1 4번. 4cm 두께, 생활 방수. 뒤집기 전후(출산 후 1~2개월 내) 구매해도 늦지 않음.", img:"https://creamhaus.co.kr/web/product/big/202610/061aa5844e4210b1d8e64d2a35ca3ac1.jpg", official:"https://creamhaus.co.kr/product/%ED%81%AC%EB%A6%BC%ED%95%98%EC%9A%B0%EC%8A%A4-%ED%94%84%EB%A6%AC2-%ED%8F%B4%EB%8D%94%EB%A7%A4%ED%8A%B8-%EB%AA%A8%EC%9D%8C%EC%A0%84/3507/", naver:"크림하우스 프리2 폴더매트" },
+    { id:"D-5", status:"buy", name:"썬데이허그 꿀잠 백색소음기", price:"32,900원", use:"잠들기·밤중 수면 유지", reason:"21종 소리, 타이머, 무드등 겸용. 신생아 권장 50dB·30cm 이상 거리 유지. 출산 후 구매 가능.", img:"https://sundayhug.kr/web/product/big/202604/ab2f01b3698fd0d0cd51aa2babc48cde.png", official:"https://sundayhug.kr/product/%EA%BF%80%EC%9E%A0-%EB%B0%B1%EC%83%89%EC%86%8C%EC%9D%8C%EA%B8%B0/732/", naver:"썬데이허그 백색소음기" },
+    { id:"D-6", status:"owned", name:"러브투드림 스와들업 라이트 0.2 TOG S", price:"보유", use:"모로반사 완화 여름용 속싸개", reason:"이미 보유. 24~27℃ 여름용으로 6월 출산에 최적. 세탁 대비 1벌만 추가 고려.", img:"https://sitem.ssgcdn.com/78/13/71/item/1000546711378_i1_370.jpg", official:"https://prod.danawa.com/info/?pcode=20800724", naver:"스와들업 라이트 0.2 TOG" },
+    { id:"D-7", status:"owned", name:"얇은 4겹 거즈 이불 / 요루거즈 블랭킷", price:"보유(1장 추가고려)", use:"낮잠·수유 시 얇은 덮개", reason:"요루거즈 멀티블랭킷 S 보유 중. 두꺼운 겉싸개·누빔 이불은 절대 구매 금지.", img:"https://ecimg.cafe24img.com/pg2207b53125527044/bamboobebe1/web/product/big/20260109/687e1dc09624d99a2e8253cbb2cf12c9.jpg", official:"https://bamboo-bebe.com/category/%EB%AA%A9%EC%9A%95%ED%83%80%EC%9B%94/108/", naver:"밤부베베 요루거즈 블랭킷" },
+    { id:"D-8", status:"buy", name:"방수패드 (침대·갈이대용 메쉬)", price:"1~2장 추가", use:"토·기저귀 샘 대비", reason:"도노도노 갈이대 세트에 1장 포함되지만, 침대용 1~2장 추가 권장. 여름엔 메쉬 소재 추천.", img:"https://img.essenlue.com/product_img/P5832_20250910093426312_c6.jpg", official:"https://www.whittlestore.com/views/shop/shopview?pack_content_id=5832", naver:"신생아 메쉬 방수패드" }
+  ],
+  E: [
+    { id:"E-1", status:"buy", name:"메르베 여름 배냇수트 (라이트)", price:"29,800원", use:"신생아 내의 (배냇저고리 대용)", reason:"얇은 면 민소매~반소매. 6월생은 두꺼운 배냇저고리 대신 라이트 배냇수트가 실사용 최고.", img:"", official:"https://merebe.co.kr/category/%EC%97%AC%EB%A6%84/472/", naver:"메르베 여름 배냇수트" },
+    { id:"E-2", status:"buy", name:"피카부 포니 반팔 배냇세트", price:"41,400원", use:"여름용 반팔 상하의", reason:"통기성 좋은 얇은 면 스판.", img:"https://cafe24.poxo.com/ec01/hipeekaboo/DTrqTwcmXhQtWpbGHztW7t79Y6DPsLOyHGuZAY1L/gB8W0N0DK6KB+8CXZhYP28gaW299XmnH0CrV80OWwfe0g==/_/web/product/big/202605/612dd16b3680f48cb6bd5deedaf16afa.jpg", official:"https://peekabookorea.com/product/%ED%8F%AC%EB%8B%88-%EB%B0%98%ED%8C%94-%EB%B0%B0%EB%83%87%EC%84%B8%ED%8A%B8/3541/", naver:"피카부 반팔 배냇세트" },
+    { id:"E-3", status:"buy", name:"오가닉 바디슈트 1+1 / 속싸개 1+1", price:"19,800원 / 22,000원", use:"일상 내의 3~5장 · 얇은 속싸개 2장", reason:"6월엔 바디슈트가 배냇저고리보다 훨씬 실용적. 배냇저고리는 선물도 많으니 1~2벌만.", img:"", official:"https://motherkmall.co.kr/project/%EC%86%8C%EC%8B%B1%ED%86%B5%ED%95%A9312/312/", naver:"신생아 반팔 바디슈트" },
+    { id:"E-4", status:"buy", name:"오가닉 손싸개 + 발싸개 / 아기 양말", price:"9,900원", use:"에어컨 냉방 대비 손·발 보호", reason:"여름엔 손싸개 대신 양말 1~2켤레 위주. 옷 소매에 손 덮개가 있으면 손싸개 생략 가능.", img:"", official:"https://motherkmall.co.kr/project/%EC%86%8C%EC%8B%B1%ED%86%B5%ED%95%A9312/312/", naver:"신생아 여름 양말" },
+    { id:"E-5", status:"buy", name:"거즈 턱받이 2P + 양말 2P", price:"26,000원", use:"수유·침 흘림", reason:"신생아 때는 손수건을 턱받이처럼 쓰는 경우가 많아 2~3장이면 충분.", img:"", official:"https://motherkmall.co.kr/project/%EC%86%8C%EC%8B%B1%ED%86%B5%ED%95%A9312/312/", naver:"신생아 거즈 턱받이" },
+    { id:"E-6", status:"owned", name:"순면 사계절 얇은 거즈 겉싸개", price:"블랭킷 대용 가능", use:"퇴원·외출 시 한 겹", reason:"요루거즈 멀티블랭킷 보유 중이며 병원·조리원 제공 여부 먼저 확인하세요.", img:"", official:"https://motherkmall.co.kr/project/%EC%86%8C%EC%8B%B1%ED%86%B5%ED%95%A9312/312/", naver:"신생아 거즈 겉싸개" }
+  ],
+  F: [
+    { id:"F-1", status:"buy", name:"브라이텍스 듀얼픽스 프로 럭스 아이사이즈", price:"1,380,000원", use:"0세~유아 360° 회전형 카시트", reason:"퇴원 당일 필수(법적 의무). 360도 회전으로 승하차 편리. 안전 직결이라 새것 권장.", img:"https://www.safian.co.kr/web/product/big/202610/45e26ae7cca5eb7c4bd461472480a33b.jpg", official:"https://www.safian.co.kr/product/detail.html?product_no=3813&cate_no=29&display_group=1", naver:"브라이텍스 듀얼픽스 프로" },
+    { id:"F-2", status:"pending", name:"페도라 NEW C0플러스 인펀트카시트 (대안)", price:"90,000원 (대여/중고추천)", use:"바구니형(신생아~15개월)", reason:"퇴원·접종 때만 쓰는 초기용이라 대여/중고가 합리적. 장기 사용은 F-1 회전형 추천.", img:"", official:"https://prebebeshop.co.kr/product-new-c0-520-category-1-display-6.html", naver:"바구니 카시트" },
+    { id:"F-3", status:"buy", name:"오이스터4 유모차 (신생아 절충형)", price:"1,380,000원", use:"신생아~4세 절충형 유모차", reason:"양대면 상태로 접히는 이지폴딩, 9.5kg. 여름엔 통풍 시트·모기장 사은품 확인.", img:"https://www.mbaby.co.kr/shopimages/icooing/0100010000172.jpg", official:"https://www.mbaby.co.kr/shop/shopdetail.html?GfDT=bmt4W18%3D&branduid=11898620", naver:"오이스터4 유모차" },
+    { id:"F-4", status:"buy", name:"베이비뵨 베이비 캐리어 하모니 (3D 메쉬)", price:"360,000원", use:"신생아~3세 3D 메쉬 아기띠", reason:"3D 메쉬라 여름에 덜 답답하고 IHDI 인증. 신생아기엔 코니 슬링·베이비뵨 미니도 좋은 대안.", img:"https://a.storyblok.com/f/187315/1500x2100/8445cfccf0/088002-baby-carrier-harmony-gray-beige-3d-mesh-lifestyle-babybjorn-1197-copy.jpg", official:"https://www.babybjorn.kr/products/baby-carriers/baby-carrier-harmony/", naver:"베이비뵨 하모니 3D메쉬" },
+    { id:"F-5", status:"buy", name:"뚜아모아 두리클래식백 (기저귀가방)", price:"78,000원", use:"외출용 대용량 가방", reason:"출산 후 1~2개월 내 구매 가능. 보냉백 일체형 백팩도 있음.", img:"", official:"https://toimoi.co.kr/category/shop/47/", naver:"뚜아모아 기저귀가방" },
+    { id:"F-6", status:"buy", name:"유모차 모기장 (풀커버 메시)", price:"6,000~12,000원", use:"7~9월 산책 모기·날벌레 차단", reason:"유모차 사은품 확인 먼저! 씌운 채 두면 내부가 더워지니 10~15분마다 통풍 확인.", img:"", official:"https://www.bebeboard.kr/guide/item/%EC%9C%A0%EB%AA%A8%EC%B0%A8-%EB%AA%A8%EA%B8%B0%EC%9E%A5-%ED%96%87%EB%B9%9B%EA%B0%80%EB%A6%AC%EA%B0%9C", naver:"유모차 풀커버 모기장" }
+  ],
+  G: [
+    { id:"G-1", status:"buy", name:"베르블랑 아기세제 중성·무향 1L", price:"13,900원", use:"아기 옷·손수건 세탁", reason:"맘가이드 A등급·무향. 출산 전 세탁조 청소 후 아기 옷 미리 세탁해 두기.", img:"https://godomall.speedycdn.net/ddb845d84d5ff0486b45b3f2f7f58300/goods/1000000037/image/detail/1000000037_detail_072.jpg", official:"https://www.vertblanc.co.kr/goods/goods_view.php?goodsNo=1000000037", naver:"베르블랑 아기세제 무향" },
+    { id:"G-2", status:"pending", name:"프랭클린 아기 세탁세제 무향 1L (대안)", price:"16,900원", use:"아기 옷 세탁 (고농축 중성)", reason:"G-1 대안. 세탁조 클리너와 함께 쓰면 냄새 관리에 좋음.", img:"https://frankliin.com/web/product/big/202408/c03083f3793193ba6657def31ccb3174.jpg", official:"https://frankliin.com/product/%ED%94%84%EB%9E%AD%ED%81%B4%EB%A6%B0-%EC%95%84%EA%B8%B0-%EC%84%B8%ED%83%81%EC%84%B8%EC%A0%9C-%EB%AC%B4%ED%96%A5-1l-%EC%8B%A0%EC%83%9D%EC%95%84-%EA%B3%A0%EB%86%8D%EC%B6%95-%EC%A4%91%EC%84%B1%EC%84%B8%EC%A0%9C/38/", naver:"프랭클린 아기세제 무향" },
+    { id:"G-3", status:"buy", name:"아기 옷걸이 · 세탁망 · 빨래바구니", price:"일괄 구매", use:"작은 아기옷 분리 세탁·정리", reason:"성인용 세탁물과 분리 보관 및 세탁 시 필수.", img:"", official:"https://motherkmall.co.kr/category/%EC%84%B8%ED%83%81%EC%84%B8%EC%B2%99/28/", naver:"아기 옷걸이 세탁망 세트" },
+    { id:"G-4", status:"buy", name:"젖병 세척용 스텐 설거지통", price:"1~2만원대", use:"개수대 젖병 전용 세척통", reason:"릴스2 크리에이터 추천. 일반 설거지와 분리해 젖병만 담아 씻어 위생적.", img:"", official:"", naver:"스텐 젖병 설거지통" },
+    { id:"G-5", status:"owned", name:"에어컨 · 제습기 · 서큘레이터 점검", price:"보유 기기 점검", use:"아기방 22~24℃ · 습도 50~60% 유지", reason:"6월 출산이므로 가습기보다 출산 전 에어컨 분해 청소와 제습기 필터 점검이 최우선.", img:"", official:"", naver:"" }
+  ]
+};
+
+const statusMap = {
+  owned: { cls: "st-owned", rowCls: "status-owned", text: "✅ 보유/확정" },
+  pending: { cls: "st-pending", rowCls: "status-pending", text: "🟡 고민/계획" },
+  buy: { cls: "st-buy", rowCls: "status-buy", text: "🛒 구매필요" }
+};
+
+function createItemHTML(item, isSupplement = false) {
+  const st = statusMap[item.status] || statusMap.buy;
+  const thumbHTML = item.img
+    ? `<img src="${item.img}" alt="${item.name}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.innerHTML='🍼'">`
+    : (isSupplement ? "💊" : "🍼");
+
+  let btns = "";
+  if (item.official) {
+    btns += `<a class="btn-link btn-official" href="${item.official}" target="_blank" rel="noopener">🏷️ 공식몰/판매처</a>`;
+  }
+  if (item.naver) {
+    const q = encodeURIComponent(item.naver);
+    btns += `<a class="btn-link btn-naver" href="https://search.shopping.naver.com/search/all?query=${q}" target="_blank" rel="noopener">🛒 네이버쇼핑</a>`;
+  }
+  if (item.coupang) {
+    const q = encodeURIComponent(item.coupang);
+    btns += `<a class="btn-link btn-coupang" href="https://www.coupang.com/np/search?q=${q}" target="_blank" rel="noopener">🚀 쿠팡</a>`;
+  }
+  if (!btns) {
+    btns = `<span class="btn-link btn-pharmacy">🏥 약국 구매 / 보유 기기 점검</span>`;
+  }
+
+  return `
+    <div class="item-row ${st.rowCls}" data-status="${item.status}" data-text="${(item.id + ' ' + item.name + ' ' + item.use + ' ' + item.reason).toLowerCase()}">
+      <div class="item-thumb">${thumbHTML}</div>
+      <div class="item-body">
+        <div class="item-top">
+          <div class="item-title-wrap">
+            <span class="item-code">${item.id}</span>
+            <span class="item-name">${item.name}</span>
+            <span class="item-price">${item.price}</span>
+          </div>
+          <span class="status-badge ${st.cls}">${st.text}</span>
+        </div>
+        <div class="item-meta">
+          <div class="meta-box"><strong>🎯 용도 · 시기</strong>${item.use}</div>
+          <div class="meta-box"><strong>✨ 추천 이유 · 대안 · 팁</strong>${item.reason}</div>
+        </div>
+        <div class="item-actions">${btns}</div>
+      </div>
+    </div>
+  `;
+}
+
+let currentFilter = "all";
+let currentQuery = "";
+
+function renderAll() {
+  const supContainer = document.getElementById("list-supplements");
+  const filteredSup = SUPPLEMENTS.filter(matchFilter);
+  supContainer.innerHTML = filteredSup.length
+    ? filteredSup.map(i => createItemHTML(i, true)).join("")
+    : `<div class="empty-msg">조건에 맞는 영양제가 없습니다.</div>`;
+  document.getElementById("cnt-supplements").textContent = filteredSup.length;
+
+  Object.keys(CATEGORIES).forEach(cat => {
+    const container = document.getElementById("list-" + cat);
+    const filtered = CATEGORIES[cat].filter(matchFilter);
+    container.innerHTML = filtered.length
+      ? filtered.map(i => createItemHTML(i, false)).join("")
+      : `<div class="empty-msg">조건에 맞는 품목이 없습니다.</div>`;
+    document.getElementById("cnt-" + cat).textContent = filtered.length;
+  });
+}
+
+function matchFilter(item) {
+  const statusOk = (currentFilter === "all") || (item.status === currentFilter);
+  const text = (item.id + " " + item.name + " " + item.use + " " + item.reason).toLowerCase();
+  const queryOk = !currentQuery || text.includes(currentQuery);
+  return statusOk && queryOk;
+}
+
+document.querySelectorAll(".filter-pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentFilter = btn.dataset.filter;
+    renderAll();
+  });
+});
+
+document.getElementById("searchInput").addEventListener("input", e => {
+  currentQuery = e.target.value.trim().toLowerCase();
+  renderAll();
+});
+
+// ScrollSpy for Left Sidebar TOC
+const sections = document.querySelectorAll(".sec-block");
+const tocLinks = document.querySelectorAll(".toc-link");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.getAttribute("id");
+      tocLinks.forEach(link => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + id);
+      });
+    }
+  });
+}, { rootMargin: "-20% 0px -65% 0px", threshold: 0 });
+
+sections.forEach(sec => observer.observe(sec));
+
+renderAll();
+</script>
 
 </body>
 </html>
